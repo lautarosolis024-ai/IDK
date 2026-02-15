@@ -1,0 +1,664 @@
+// Laucha App - Elite CDM Performance System
+// Three-Pillar Integration: Pintus (Fitness) + Collins (Nutrition) + Abrahams (Psychology)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================
+// ATHLETE PROFILE
+// ============================================
+
+model AthleteProfile {
+  id            String   @id @default(cuid())
+  name          String   @default("Laucha")
+  
+  // Physical stats
+  height        Float?   // cm
+  weight        Float?   // kg
+  bodyFatPercent Float?
+  age           Int?
+  position      String   @default("CDM")
+  
+  // Performance baselines
+  masBaseline       Float? // m/s (Maximal Aerobic Speed)
+  cmjBaseline       Float? // cm (Countermovement Jump)
+  sprint10m         Float? // seconds
+  sprint30m         Float? // seconds
+  
+  // Strength baselines (1RM)
+  squatMax          Float? // kg
+  deadliftMax       Float? // kg
+  benchMax          Float? // kg
+  hipThrustMax      Float? // kg
+  pullUpMax         Float? // kg or reps
+  
+  // Goals
+  targetWeight      Float?
+  targetBodyFat     Float?
+  targetMAS         Float?
+  
+  // Settings
+  darkMode          Boolean @default(true)
+  notifications     Boolean @default(false)
+  
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  
+  // Relations
+  dailyCheckIns     DailyCheckIn[]
+  trainingSessions  TrainingSession[]
+  testResults       TestResult[]
+  bodyMaps          BodyMapEntry[]
+  nutritionLogs     NutritionLog[]
+  meals             Meal[]
+  journals          JournalEntry[]
+  mentalTools       MentalToolUsage[]
+  hydrationLogs     HydrationLog[]
+  weeklyPlans       WeeklyPlan[]
+}
+
+// ============================================
+// DAILY CHECK-IN (Morning + Evening)
+// ============================================
+
+model DailyCheckIn {
+  id            String   @id @default(cuid())
+  profileId     String?
+  date          DateTime @default(now())
+  
+  profile       AthleteProfile? @relation(fields: [profileId], references: [id])
+  
+  // MORNING WELLNESS (Pintus)
+  sleepHours        Float?  // hours
+  sleepQuality      Int?    // 1-5 (1=terrible, 5=excellent)
+  bodyweight        Float?  // kg (morning weight)
+  urineColor        Int?    // 1-8 (1=clear, 8=dark - Collins hydration)
+  
+  // Wellness components (Pintus scale 1-5, 5=best)
+  fatigueLevel      Int?    // 1=fatigued, 5=fresh
+  sorenessLevel     Int?    // 1=very sore, 5=fresh
+  stressLevel       Int?    // 1=stressed, 5=relaxed
+  moodLevel         Int?    // 1=bad mood, 5=great mood
+  
+  // MENTAL STATE (Abrahams)
+  mentalIntent      Int?    // 1-5 (distracted to focused)
+  selfBelief        Int?    // 1-5 (doubt to certainty)
+  resilience        Int?    // 1-5 (overwhelmed to calm)
+  bodyController    Int?    // 1-5 (lethargic to explosive)
+  
+  // Calculated totals
+  totalWellness     Int?    // Sum of wellness components (max 20)
+  totalMental       Int?    // Sum of mental components (max 20)
+  
+  // EVENING (Win Log - Abrahams)
+  eveningComplete   Boolean @default(false)
+  win1              String?
+  win2              String?
+  win3              String?
+  tomorrowPreview   String?
+  
+  // Nutrition confirmation
+  nutritionConfirmed Boolean @default(false)
+  nutritionNotes    String?
+  
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+// ============================================
+// TRAINING (Pintus Methodology)
+// ============================================
+
+// Exercise Library
+model Exercise {
+  id              String   @id @default(cuid())
+  name            String
+  category        String   // bilateral, unilateral, posterior, plyometric, upper, core, accessory, warmup
+  primaryMuscle   String
+  secondaryMuscle String?
+  description     String?
+  cdmRelevance    String?  // Why CDM needs this
+  videoUrl        String?
+  imageUrl        String?
+  
+  // Form cues (hidden behind tap)
+  cue1            String?
+  cue2            String?
+  cue3            String?
+  
+  // Training phases (Pintus periodization)
+  phase1Sets      Int?
+  phase1Reps      String?
+  phase1Load      String?
+  phase2Sets      Int?
+  phase2Reps      String?
+  phase2Load      String?
+  phase3Sets      Int?
+  phase3Reps      String?
+  phase3Load      String?
+  
+  tempo           String?
+  restSeconds     Int?
+  notes           String?
+  
+  isActive        Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  
+  workoutExercises WorkoutExercise[]
+  sessionExercises SessionExercise[]
+}
+
+// Workout Templates
+model Workout {
+  id              String   @id @default(cuid())
+  name            String
+  description     String?
+  type            String   // strength, conditioning, recovery, speed, activation, warmup
+  phase           String?  // foundation, loading, latigo, in-season
+  mdDay           String?  // MD+1, MD-2, MD-3, MD-4, MD-1, MD, match
+  duration        Int?     // estimated minutes
+  intensity       Int?     // 1-10
+  isTemplate      Boolean  @default(false)
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  
+  exercises       WorkoutExercise[]
+  sessions        TrainingSession[]
+}
+
+// Exercise in a workout
+model WorkoutExercise {
+  id              String   @id @default(cuid())
+  workoutId       String
+  exerciseId      String
+  order           Int
+  sets            Int
+  reps            String
+  load            String?
+  restSec         Int?
+  notes           String?
+  
+  // For interval exercises
+  workSeconds     Int?
+  restSeconds     Int?
+  
+  workout         Workout  @relation(fields: [workoutId], references: [id], onDelete: Cascade)
+  exercise        Exercise @relation(fields: [exerciseId], references: [id])
+  
+  // Session tracking
+  completedSets   Int      @default(0)
+  actualLoad      Float?
+}
+
+// Training Session (actual performed workout)
+model TrainingSession {
+  id              String   @id @default(cuid())
+  profileId       String?
+  workoutId       String?
+  date            DateTime @default(now())
+  
+  // Session type
+  type            String   // strength, conditioning, recovery, speed, match, warmup
+  name            String?
+  
+  // Duration and load
+  plannedDuration Int?     // minutes
+  actualDuration  Int?     // minutes (auto-tracked)
+  sRPE            Int?     // 1-10 (user rated post-session)
+  loadAU          Int?     // sRPE × duration (calculated)
+  
+  // Session state
+  status          String   @default("planned") // planned, in_progress, completed, skipped
+  startedAt       DateTime?
+  completedAt     DateTime?
+  
+  // Mental debrief (post-session)
+  performanceRating Int?   // 1-10
+  positiveNote    String?  // "Why as high as X?"
+  
+  // Notes
+  notes           String?
+  
+  workout         Workout? @relation(fields: [workoutId], references: [id])
+  profile         AthleteProfile? @relation(fields: [profileId], references: [id])
+  
+  // Session exercises (completed state)
+  sessionExercises SessionExercise[]
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// Individual exercise in a training session
+model SessionExercise {
+  id              String   @id @default(cuid())
+  sessionId       String
+  exerciseId      String
+  exercise        Exercise @relation(fields: [exerciseId], references: [id])
+  session         TrainingSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  
+  order           Int
+  sets            Int
+  reps            String
+  load            String?
+  restSec         Int?
+  
+  // Interval tracking
+  workSeconds     Int?
+  restSeconds     Int?
+  
+  // Completion state
+  completedSets   Int      @default(0)
+  status          String   @default("pending") // pending, in_progress, completed, skipped
+  startedAt       DateTime?
+  completedAt     DateTime?
+  
+  notes           String?
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// ============================================
+// BODY MAP (Granular Muscle Tracking)
+// ============================================
+
+model BodyMapEntry {
+  id              String   @id @default(cuid())
+  profileId       String?
+  date            DateTime @default(now())
+  timing          String   @default("post_session") // morning, post_session, evening
+  
+  profile         AthleteProfile? @relation(fields: [profileId], references: [id])
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  
+  muscles         MuscleStatus[]
+}
+
+model MuscleStatus {
+  id              String   @id @default(cuid())
+  bodyMapId       String
+  bodyMap         BodyMapEntry @relation(fields: [bodyMapId], references: [id], onDelete: Cascade)
+  
+  muscleName      String   // e.g., "quads_left", "hamstrings_right", "calves", "lower_back"
+  muscleGroup     String   // legs, core, upper, arms
+  side            String?  // left, right, or null for central
+  
+  status          Int      @default(1) // 1=fresh, 2=light soreness, 3=moderate, 4=significant, 5=pain
+  
+  notes           String?
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// ============================================
+// TESTING (Periodic Assessments)
+// ============================================
+
+model TestResult {
+  id              String   @id @default(cuid())
+  profileId       String?
+  date            DateTime @default(now())
+  testType        String   // MAS, CMJ, 1RM_squat, 1RM_deadlift, sprint_10m, sprint_30m
+  
+  // Results
+  value           Float    // The actual test result
+  unit            String   // m/s, cm, kg, seconds
+  
+  // Context
+  conditions      String?  // indoor, outdoor, surface type
+  notes           String?
+  
+  // Comparison
+  previousValue   Float?
+  improvement     Float?   // percentage improvement
+  
+  profile         AthleteProfile? @relation(fields: [profileId], references: [id])
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// ============================================
+// WEEKLY PLANNING (MD-X Microcycle)
+// ============================================
+
+model WeeklyPlan {
+  id              String   @id @default(cuid())
+  profileId       String?
+  weekStartDate   DateTime
+  weekEndDate     DateTime
+  
+  // Match day info
+  hasMatch        Boolean  @default(false)
+  matchDay        DateTime?
+  matchType       String?  // real, simulated, trial
+  
+  // Weekly targets
+  targetLoadAU    Int?
+  plannedSessions Int?
+  
+  // Actual totals (end of week)
+  actualLoadAU    Int?
+  completedSessions Int?
+  
+  // ACWR calculation
+  acuteLoad       Float?
+  chronicLoad     Float?
+  acwr            Float?
+  
+  profile         AthleteProfile? @relation(fields: [profileId], references: [id])
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  
+  days            WeeklyPlanDay[]
+}
+
+model WeeklyPlanDay {
+  id              String   @id @default(cuid())
+  weeklyPlanId    String
+  weeklyPlan      WeeklyPlan @relation(fields: [weeklyPlanId], references: [id], onDelete: Cascade)
+  
+  date            DateTime
+  dayName         String   // MD+1, MD-2, MD-3, MD-4, MD-1, MD, MD+2 or day name
+  isMatchDay      Boolean  @default(false)
+  
+  // Planned session
+  plannedType     String?  // rest, recovery, strength, conditioning, speed, match
+  plannedIntensity Int?    // 1-10
+  plannedDuration Int?
+  
+  // Actual
+  sessionId       String?
+  completed       Boolean  @default(false)
+  
+  notes           String?
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// ============================================
+// NUTRITION (Collins Methodology)
+// ============================================
+
+// Recipe Library
+model Recipe {
+  id              String   @id @default(cuid())
+  name            String
+  category        String   // fuelling, recovery, maintenance, snack, breakfast, pre_training
+  description     String?
+  instructions    String    // JSON array of steps
+  ingredients     String    // JSON array of ingredients
+  
+  // Nutritional data per serving
+  calories        Int
+  proteinG        Float     // grams
+  carbsG          Float
+  fatG            Float
+  fiberG          Float?
+  sugarG          Float?
+  
+  // Timing recommendations
+  preTraining     Boolean   @default(false)
+  postTraining    Boolean   @default(false)
+  restDay         Boolean   @default(false)
+  
+  // Tags
+  isVegan         Boolean   @default(false)
+  isVegetarian    Boolean   @default(false)
+  isGlutenFree    Boolean   @default(false)
+  
+  imageUrl        String?
+  
+  isActive        Boolean   @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  
+  meals           Meal[]
+}
+
+// Meal Log
+model Meal {
+  id              String   @id @default(cuid())
+  profileId       String?
+  recipeId        String?
+  date            DateTime @default(now())
+  mealType        String   // breakfast, lunch, dinner, snack, pre_training, post_training
+  
+  // Actual consumption
+  servings        Float    @default(1.0)
+  
+  // Nutritional tracking
+  actualProteinG  Float?
+  actualCarbsG    Float?
+  actualFatG      Float?
+  actualCalories  Int?
+  
+  // Compliance
+  followedPlan    Boolean   @default(true)
+  notes           String?
+  
+  profile         AthleteProfile? @relation(fields: [profileId], references: [id])
+  recipe          Recipe? @relation(fields: [recipeId], references: [id])
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// Daily Nutrition Summary
+model NutritionLog {
+  id              String   @id @default(cuid())
+  profileId       String?
+  date            DateTime @default(now())
+  
+  // Targets (calculated based on training day)
+  targetCarbsG    Float?
+  targetProteinG  Float?
+  targetFatG      Float?
+  targetCalories  Int?
+  targetHydrationMl Int?
+  
+  // Actual
+  actualCarbsG    Float?
+  actualProteinG  Float?
+  actualFatG      Float?
+  actualCalories  Int?
+  actualHydrationMl Int?
+  
+  // Supplement tracking
+  caffeineMg      Int?
+  creatineG       Float?
+  beetrootJuiceMl Int?
+  tartCherryMl    Int?
+  
+  // Assessment
+  withinTargets    Boolean  @default(true)
+  notes            String?
+  
+  profile         AthleteProfile? @relation(fields: [profileId], references: [id])
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// Hydration Tracking
+model HydrationLog {
+  id              String   @id @default(cuid())
+  profileId       String?
+  date            DateTime @default(now())
+  
+  // Pre-training
+  preTrainingMl   Int      @default(0)
+  preTrainingTime DateTime?
+  
+  // Throughout day (tap to add)
+  totalMl         Int      @default(0)
+  
+  // Post-training
+  postTrainingMl  Int      @default(0)
+  
+  // Assessment
+  urineColor      Int?     // 1-8 scale
+  bodyweightPre   Float?
+  bodyweightPost  Float?
+  weightLossKg    Float?
+  
+  profile         AthleteProfile? @relation(fields: [profileId], references: [id])
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// ============================================
+// PSYCHOLOGY (Abrahams Methodology)
+// ============================================
+
+// Journal Entries
+model JournalEntry {
+  id              String   @id @default(cuid())
+  profileId       String?
+  date            DateTime @default(now())
+  
+  // Prompt used
+  promptType      String?  // game_face, controlled, best_pass, ant_squashed, mastery_goals, etc.
+  promptText      String?
+  
+  // Response
+  content         String
+  wordCount       Int?
+  
+  // Mood tagging
+  moodBefore      Int?     // 1-5
+  moodAfter       Int?     // 1-5
+  
+  profile         AthleteProfile? @relation(fields: [profileId], references: [id])
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// Mental Tool Usage Tracking
+model MentalToolUsage {
+  id              String   @id @default(cuid())
+  profileId       String?
+  date            DateTime @default(now())
+  
+  toolName        String   // mindset_statement, bam_trigger, match_script, confidence_reel, etc.
+  toolCategory    String   // priming, focus, recovery, visualization
+  
+  duration        Int?     // seconds
+  
+  // Effectiveness
+  preState        Int?     // 1-5
+  postState       Int?     // 1-5
+  improvement     Int?
+  
+  // Notes
+  notes           String?
+  
+  profile         AthleteProfile? @relation(fields: [profileId], references: [id])
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// Mental Cue Library (stored for quick access)
+model MentalCue {
+  id              String   @id @default(cuid())
+  cue             String
+  context         String   // before_training, during_hard, pre_match, after_bad_day
+  category        String   // focus, resilience, confidence, recovery
+  description     String?
+  
+  isActive        Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// Visualization Scripts
+model VisualizationScript {
+  id              String   @id @default(cuid())
+  name            String
+  duration        Int      // seconds
+  category        String   // pre_match, pre_training, confidence, recovery
+  
+  // Script content (step-by-step)
+  steps           String   // JSON array
+  
+  // Audio
+  audioUrl        String?
+  
+  isActive        Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// ============================================
+// AI COACH CONVERSATIONS
+// ============================================
+
+model AIConversation {
+  id              String   @id @default(cuid())
+  date            DateTime @default(now())
+  
+  // Context
+  contextType     String?  // general, training_override, nutrition_advice, mental_support
+  
+  // Messages stored as JSON
+  messages        String   // JSON array of {role, content, timestamp}
+  
+  // Outcome
+  resolved        Boolean  @default(false)
+  actionTaken     String?
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// ============================================
+// CONDITIONING PROTOCOLS (Pintus)
+// ============================================
+
+model ConditioningProtocol {
+  id              String   @id @default(cuid())
+  name            String
+  description     String?
+  type            String   // interval, continuous, shuttle, hiit
+  
+  // Protocol parameters
+  workSeconds     Int?
+  restSeconds     Int?
+  sets            Int?
+  reps            Int?
+  totalDuration   Int?     // minutes
+  
+  // Intensity
+  intensityPercent Int?    // % of MAS
+  targetHRzone     String?
+  
+  // John Terry Protocol specific
+  inclinePercent   Float?
+  speedKmh         Float?
+  
+  // Pintus phase
+  phase            String?  // foundation, loading, latigo
+  
+  notes           String?
+  
+  isActive        Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}

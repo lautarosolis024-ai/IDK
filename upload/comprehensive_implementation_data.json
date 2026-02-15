@@ -1,0 +1,1096 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-01-15",
+    "sources": {
+      "pintus": "Antonio Pintus Fitness Methodology - Real Madrid/Inter Milan/Juventus",
+      "collins": "James Collins Sports Nutrition - Arsenal/England/France National Teams",
+      "abrahams": "Dan Abrahams Performance Psychology - Elite Football Mental Training"
+    }
+  },
+  "pintus": {
+    "mdxMicrocycle": {
+      "description": "Match Day minus X structure for weekly periodization",
+      "defaultMatchDay": "Sunday",
+      "days": [
+        {
+          "day": "MD+1",
+          "name": "Recovery",
+          "focus": "Metabolic Clearing",
+          "intensity": 2,
+          "volume": 3,
+          "cnsLoad": 1,
+          "duration": "45-60 min",
+          "primaryProtocol": "Active Recovery",
+          "activities": [
+            "20 min jog at 12 km/h",
+            "Sauna",
+            "Hydrotherapy",
+            "Manual massage",
+            "Lactate clearing"
+          ],
+          "perceivedExertion": 2,
+          "playerDescriptor": "Flushing the legs",
+          "nextDayReadiness": "High - necessary for stiffness reduction"
+        },
+        {
+          "day": "MD+2",
+          "name": "Rest/Structural Maintenance",
+          "focus": "Total Recovery",
+          "intensity": 1,
+          "volume": 1,
+          "cnsLoad": 1,
+          "duration": "0-60 min",
+          "primaryProtocol": "Total Rest or Light Technical",
+          "activities": [
+            "Glycogen replenishment",
+            "CNS recovery",
+            "Data analysis for load adjustment"
+          ],
+          "perceivedExertion": 1,
+          "playerDescriptor": "Rest day",
+          "nextDayReadiness": "Peak - full recovery"
+        },
+        {
+          "day": "MD-4",
+          "name": "Peak Load",
+          "focus": "Physiological Shock",
+          "intensity": 9,
+          "volume": 10,
+          "cnsLoad": 8,
+          "duration": "180 min",
+          "primaryProtocol": "Maximum Metabolic Conditioning",
+          "activities": [
+            "Strength and stability work",
+            "Hypoxia mask training",
+            "Intermittent running protocols",
+            "Small-sided games (4v4, 5v5)"
+          ],
+          "perceivedExertion": 10,
+          "playerDescriptor": "The Marathon",
+          "nextDayReadiness": "Low - requires 48 hours for full CNS recovery",
+          "minuteByMinute": [
+            {"time": "00:00-00:20", "segment": "Dynamic Warm-up", "details": "Joint mobility, myofascial activation, dynamic stretching"},
+            {"time": "00:20-00:40", "segment": "Mask-Assisted Testing", "details": "High-intensity running with hypoxia mask, metabolic threshold assessment"},
+            {"time": "00:40-00:50", "segment": "Rehydration & Transition", "details": "Fluid intake calibrated to sweat rate"},
+            {"time": "00:50-01:30", "segment": "Structural Strength", "details": "Weights, dumbbells, bars - posterior chain and core"},
+            {"time": "01:30-02:00", "segment": "Technical Pressing Circuits", "details": "4v4 or 5v5 SSG with 1-touch restrictions"},
+            {"time": "02:00-02:30", "segment": "Intermittent Circuits", "details": "30-30 runs at 100% MAS with active recovery at 50%"},
+            {"time": "02:30-02:50", "segment": "Explosive Finishers", "details": "Short-burst sprints (5-10m) and plyometric jumps under fatigue"},
+            {"time": "02:50-03:00", "segment": "Metabolic Cool-down", "details": "Slow jogging and static stretching"}
+          ]
+        },
+        {
+          "day": "MD-3",
+          "name": "Tactical",
+          "focus": "Strategic Consolidation",
+          "intensity": 6,
+          "volume": 7,
+          "cnsLoad": 5,
+          "duration": "90-120 min",
+          "primaryProtocol": "Position-Specific Drills",
+          "activities": [
+            "Tactical integration",
+            "Technical drills at high HR",
+            "Deceleration work",
+            "SSG 4v4, 8v8"
+          ],
+          "perceivedExertion": 7,
+          "playerDescriptor": "Tactical focus",
+          "nextDayReadiness": "Moderate - tactical load"
+        },
+        {
+          "day": "MD-2",
+          "name": "Speed",
+          "focus": "Neuromuscular Reactivity",
+          "intensity": 8,
+          "volume": 4,
+          "cnsLoad": 9,
+          "duration": "60-75 min",
+          "primaryProtocol": "Speed/Activation",
+          "activities": [
+            "Reactive agility drills",
+            "5-20m sprints",
+            "Explosive movements",
+            "Fast-twitch stimulation"
+          ],
+          "perceivedExertion": 7,
+          "playerDescriptor": "Snap and Pop",
+          "nextDayReadiness": "Moderate - stimulates without draining"
+        },
+        {
+          "day": "MD-1",
+          "name": "Prep",
+          "focus": "Nervous System Priming",
+          "intensity": 5,
+          "volume": 2,
+          "cnsLoad": 7,
+          "duration": "45-60 min",
+          "primaryProtocol": "Activation Session",
+          "activities": [
+            "Set pieces",
+            "Light ball work",
+            "Brief high-intensity drills at 100%",
+            "CNS priming"
+          ],
+          "perceivedExertion": 4,
+          "playerDescriptor": "Sharp and Ready",
+          "nextDayReadiness": "Peak - ensures optimal CNS firing"
+        },
+        {
+          "day": "MD",
+          "name": "Match Day",
+          "focus": "Competition",
+          "intensity": 10,
+          "volume": 10,
+          "cnsLoad": 10,
+          "duration": "90+ min",
+          "primaryProtocol": "Full Competitive Effort",
+          "activities": [
+            "Match performance",
+            "Full intensity execution"
+          ],
+          "perceivedExertion": 10,
+          "playerDescriptor": "Maximum effort",
+          "nextDayReadiness": "Recovery required"
+        }
+      ]
+    },
+    "preSeason": {
+      "totalWeeks": 6,
+      "phases": [
+        {
+          "phase": 1,
+          "name": "Foundation",
+          "weeks": "1-2",
+          "focus": "Aerobic Base & Tissue Tolerance",
+          "intensityModality": 4,
+          "volumeModality": 9,
+          "trainingModality": "Continuous Runs (12-15 km/h)",
+          "objectives": [
+            "Establish massive aerobic base",
+            "Quantify metabolic profile",
+            "Build tolerance to strain",
+            "Ball is rarely the protagonist",
+            "Condition ligaments and tendons"
+          ],
+          "keyDrills": [
+            {
+              "name": "1000m Intervals",
+              "protocol": "1000m in under 4 minutes",
+              "rest": "3 minutes",
+              "repetitions": 7,
+              "purpose": "Build mitochondrial density"
+            }
+          ],
+          "testing": [
+            "Maximal Aerobic Speed (MAS) testing",
+            "Hypoxia mask oxygen-to-carbohydrate analysis",
+            "Aerobic and anaerobic threshold identification"
+          ]
+        },
+        {
+          "phase": 2,
+          "name": "Loading",
+          "weeks": "3-4",
+          "focus": "Metabolic Power & Myofibrillar Hypertrophy",
+          "intensityModality": 7,
+          "volumeModality": 10,
+          "trainingModality": "30-30 Intervals, Hypertrophy Weights",
+          "objectives": [
+            "Double sessions as standard",
+            "Morning: Muscle work (10:00 AM)",
+            "Afternoon: Ball work and circuits (5:30 PM)",
+            "Lower-limb strength development",
+            "Eccentric loading tolerance"
+          ],
+          "keyDrills": [
+            {
+              "name": "30-30 Protocol",
+              "workPhase": "30s at 100% MAS",
+              "recoveryPhase": "30s at 50% MAS (9 km/h jog)",
+              "heartRateReserve": "85.7%",
+              "purpose": "Clear metabolic byproducts while in motion"
+            }
+          ]
+        },
+        {
+          "phase": 3,
+          "name": "Latigo (Whip)",
+          "weeks": "5-6",
+          "focus": "Explosiveness & CNS Sharpening",
+          "intensityModality": 9,
+          "volumeModality": 5,
+          "trainingModality": "10s Sprints, COD, Small-Sided Circuits",
+          "objectives": [
+            "Match-level intensity or higher",
+            "Intermittent protocols",
+            "Fast-strength and explosive areas",
+            "CNS priming for rapid decision-making"
+          ],
+          "keyDrills": [
+            {
+              "name": "Short-Burst Sprints",
+              "duration": "10 seconds",
+              "type": "Change of Direction (COD) drills"
+            },
+            {
+              "name": "High-Intensity Tactical Circuits",
+              "focus": "Match-specific explosiveness"
+            }
+          ]
+        }
+      ],
+      "phaseBreakdown": {
+        "phase1": {
+          "primaryFocus": "Aerobic Base & Tissue Stability",
+          "intensity": 4,
+          "volume": 9,
+          "modality": "Continuous Runs (12-15 km/h)"
+        },
+        "phase2": {
+          "primaryFocus": "Metabolic Power & Strength",
+          "intensity": 7,
+          "volume": 10,
+          "modality": "30-30 Intervals, Hypertrophy Weights"
+        },
+        "phase3": {
+          "primaryFocus": "Explosiveness & CNS Sharpening",
+          "intensity": 9,
+          "volume": 5,
+          "modality": "10s Sprints, COD, Small-Sided Circuits"
+        }
+      }
+    },
+    "offSeason": {
+      "philosophy": "Active Rest - Not total cessation",
+      "standards": {
+        "bodyFatPercentage": {
+          "target": "8-10%",
+          "youthAverage": "16.8%",
+          "eliteStandard": "Aggressive weight management"
+        },
+        "trainingFrequency": "Twice per week minimum",
+        "monitoringMetrics": ["Strength", "Speed", "Resistance", "Flexibility"],
+        "hormonalChecks": ["Salivary Cortisol (sC)", "Testosterone (sT)"]
+      },
+      "protocols": {
+        "activeRestFrequency": "Minimum 3 aerobic sessions per week",
+        "worldCupModel": {
+          "nonTournamentPlayers": "Second pre-season",
+          "returningPlayers": "100% rest followed by gradual integration"
+        }
+      },
+      "weightManagement": {
+        "morientesRule": "4kg loss in 21 days acceptable",
+        "philosophy": "Any excess weight is a liability"
+      }
+    },
+    "trainingProtocols": {
+      "intermittentRunning": {
+        "15-15": {
+          "name": "15-15 Intervals",
+          "workPhase": "15s at 110% MAS",
+          "recoveryPhase": "15s active recovery",
+          "purpose": "Maximize VO2max & lactate clearance",
+          "keyMetric": "%HRres"
+        },
+        "30-30": {
+          "name": "30-30 Protocol",
+          "workPhase": "30s at 100% MAS",
+          "recoveryPhase": "30s jog at 50% MAS (9 km/h)",
+          "heartRateReserve": "85.7%",
+          "comparison": "Superior to passive recovery (77.2%)"
+        }
+      },
+      "smallSidedGames": {
+        "4v4": {
+          "format": "4v4 Restricted Touch",
+          "keyMetric": "RAc:Dc",
+          "purpose": "High-frequency stopping/starting"
+        },
+        "8v8": {
+          "format": "8v8",
+          "purpose": "Position-specific work"
+        },
+        "10v10": {
+          "format": "Large-Sided Games (10v10)",
+          "keyMetric": "Total Distance Covered / High-Speed Running",
+          "purpose": "Build total distance and high-speed volume"
+        }
+      },
+      "conditioningMethods": [
+        {
+          "id": 1,
+          "name": "Course-Navette (Beep Test)",
+          "description": "20m shuttles, starting at 8 km/h, increasing by 0.5 km/h every minute",
+          "purpose": "Identify threshold levels"
+        },
+        {
+          "id": 2,
+          "name": "John Terry Protocol",
+          "description": "Treadmill: 12% incline, 18 km/h, 20s on / 40s off",
+          "repetitions": 15,
+          "location": "Gym indoor"
+        },
+        {
+          "id": 3,
+          "name": "75-Yard Shuttles",
+          "description": "Full pitch length (75m) in 20s, rest 20s",
+          "duration": "10 minutes"
+        },
+        {
+          "id": 4,
+          "name": "15:15 Intervals",
+          "description": "15s high-intensity (90% max speed), 15s jog",
+          "sets": "2 sets of 8 minutes"
+        },
+        {
+          "id": 5,
+          "name": "Lactic Power Sprints",
+          "description": "6 x 30m sprints with only 20s rest",
+          "purpose": "Clear lactate under pressure"
+        },
+        {
+          "id": 6,
+          "name": "Box-to-Box Shuttles",
+          "description": "Between penalty boxes (80m) in 15s, jog back in 30s",
+          "repetitions": 10
+        },
+        {
+          "id": 7,
+          "name": "Tabata Field Sprints",
+          "description": "20s max effort, 10s rest",
+          "totalDuration": "4 minutes (8 rounds)"
+        },
+        {
+          "id": 8,
+          "name": "Pyramid Runs",
+          "description": "100m, 200m, 300m, 400m, 300m, 200m, 100m",
+          "restRatio": "1:1"
+        },
+        {
+          "id": 9,
+          "name": "Hill Repeats",
+          "description": "30m steep incline sprints",
+          "focus": "Glute and hamstring drive"
+        },
+        {
+          "id": 10,
+          "name": "Metabolic Dribbling",
+          "description": "4 minutes high-intensity freestyle dribbling with cuts and turns",
+          "heartRateTarget": "85% Max"
+        },
+        {
+          "id": 11,
+          "name": "Michigan Variation",
+          "description": "400m run at 70% pace, followed by 4 x 40m sprints",
+          "rounds": 4
+        }
+      ]
+    },
+    "accelerationDrills": [
+      {"name": "Prone Explosive Start", "sets": 2, "reps": 5, "distance": "10m", "rest": "90s", "description": "Lie face down, on whistle push up and sprint immediately"},
+      {"name": "Lean-Fall-Run", "sets": 3, "reps": 4, "distance": "15m", "rest": "60s", "description": "Lean forward until balance lost, sprint to catch the fall"},
+      {"name": "Staggered Stance Sprints", "sets": 3, "reps": 5, "distance": "10m", "rest": "90s", "description": "Football-specific split stance start"},
+      {"name": "Lateral Cross-Step Start", "sets": 2, "reps": 4, "distance": "10m", "rest": "60s", "description": "Cross trailing leg over lead leg to initiate sprint"},
+      {"name": "High-Knee to Sprint", "sets": 3, "reps": 3, "distance": "20m", "rest": "90s", "description": "5m high knees, 15m explosive sprint"},
+      {"name": "Mountain Climber Start", "sets": 3, "reps": 4, "distance": "10m", "rest": "90s", "description": "4 mountain climbers followed by explosive sprint"},
+      {"name": "Scallop Start (Low)", "sets": 3, "reps": 4, "distance": "15m", "rest": "60s", "description": "Deep crouch, three small rapid steps before full extension"},
+      {"name": "Falling Start (60 Deg)", "sets": 2, "reps": 6, "distance": "10m", "rest": "60s", "description": "Lean against wall at 60 degrees, release and sprint"},
+      {"name": "Backward-to-Forward Turn", "sets": 4, "reps": 3, "distance": "120m", "rest": "90s", "description": "Backpedal 3m, pivot 180 degrees and sprint forward"},
+      {"name": "Seated Explosion", "sets": 2, "reps": 5, "distance": "5m", "rest": "60s", "description": "Sit on ground, stand and sprint as fast as possible"},
+      {"name": "Rolling Start (Jog-Sprint)", "sets": 3, "reps": 4, "distance": "15m", "rest": "90s", "description": "Slow jog 5m, explode into 100% intensity at marker"},
+      {"name": "Resisted Band Release", "sets": 4, "reps": 3, "distance": "5m", "rest": "120s", "description": "Resistance band, release after 2m of resisted drive"}
+    ],
+    "decelerationDrills": [
+      {"name": "Wall Sprint Stop", "sets": 3, "reps": 6, "distance": "10m", "rest": "60s", "description": "Sprint 10m towards wall, complete dead stop 1m before wall"},
+      {"name": "Z-Cut Brake", "sets": 4, "reps": 4, "distance": "20m", "rest": "90s", "description": "Zig-zag sprint with hard brake at every cone"},
+      {"name": "Backpedal-to-Stop", "sets": 3, "reps": 5, "distance": "5m", "rest": "45s", "description": "Rapid backpedal 5m, stop and hold stable position"},
+      {"name": "180-Degree Brake", "sets": 3, "reps": 4, "distance": "15m", "rest": "90s", "description": "Sprint 15m, 180 turn, stop instantly within 1m"},
+      {"name": "Split-Squat Freeze", "sets": 3, "reps": 6, "distance": "5m", "rest": "60s", "description": "Sprint forward, land in split-squat, freeze 2s"},
+      {"name": "Box Jump Landing (Split)", "sets": 2, "reps": 10, "distance": "N/A", "rest": "45s", "description": "Jump off 30cm box, land in stable split-squat ready position"},
+      {"name": "Lateral Jump Bound & Stick", "sets": 3, "reps": 8, "distance": "N/A", "rest": "60s", "description": "Jump laterally as far as possible, stick landing on one leg"},
+      {"name": "Triple-Step Stop", "sets": 3, "reps": 6, "distance": "10m", "rest": "60s", "description": "Sprint 10m, stop within exactly three steps"}
+    ],
+    "codDrills": [
+      {"name": "Balsom Agility Run", "sets": 4, "reps": "trials", "distance": "15m", "rest": "2 min", "targetTime": "<11.5s for midfielders"},
+      {"name": "The Speed M", "sets": 5, "reps": 2, "distance": "10m sq", "rest": "90s", "description": "Trace letter M using 4 cones 10m apart with center feint"},
+      {"name": "5-10-5 Pro Agility", "sets": 3, "reps": 4, "distance": "20m tot", "rest": "60s", "description": "Sprint 5m right, 10m left, 5m back to center"},
+      {"name": "Illinois Agility (Mod)", "sets": 3, "reps": 3, "distance": "10m x 5m", "rest": "90s"},
+      {"name": "T-Drill", "sets": 3, "reps": 4, "distance": "10m x 10m", "rest": "60s"},
+      {"name": "Figure-8 Sprints", "sets": 5, "reps": 3, "distance": "5m apart", "rest": "60s"},
+      {"name": "L-Drill (3-Cone)", "sets": 3, "reps": 5, "distance": "5m sides", "rest": "60s"},
+      {"name": "Compass Drill", "sets": 2, "reps": 8, "distance": "5m radius", "rest": "90s", "description": "360-degree responsiveness"},
+      {"name": "Box Drill (Shuffle)", "sets": 4, "reps": 4, "distance": "5m sq", "rest": "60s"},
+      {"name": "Triangle COD", "sets": 3, "reps": 6, "distance": "5m sides", "rest": "60s"}
+    ],
+    "hypoxiaTraining": {
+      "maskSystem": "Layer 5 masks",
+      "cost": "$35,000 per unit",
+      "altitudeRange": {
+        "min": "910 meters",
+        "max": "5,500 meters"
+      },
+      "purpose": [
+        "Real-time analysis of oxygen and carbohydrate consumption",
+        "Determine exact aerobic and anaerobic thresholds",
+        "Identify velocity at Maximal Aerobic Speed (vMAS)",
+        "Force body to adapt to reduced oxygen availability",
+        "Enhance erythropoiesis"
+      ]
+    },
+    "loadManagement": {
+      "philosophy": "Calculated millimeter - push to absolute limit without tissue failure",
+      "injuryPreventionGoal": "Eliminate repeat of 59-injury season",
+      "principles": [
+        "Hypoxia for metabolic stress without orthopedic impact",
+        "Individual data analysis after each session",
+        "Taper players showing signs of excessive fatigue",
+        "Use game breaks for recovery opportunities"
+      ],
+      "performanceIndicators": {
+        "secondHalfSprintDistance": "+8% after 60th minute",
+        "lateGoals": "High percentage after 75th minute"
+      }
+    },
+    "cdmPositionProfile": {
+      "totalDistance": "11-13 km",
+      "highIntensitySprints": "40-60 (above 25 km/h)",
+      "accelerationsDecelerations": "600-800",
+      "aerialDuels": "5-8",
+      "passCompletion": "90%+",
+      "rationale": {
+        "totalDistance": "Highest positional average due to constant shuttling",
+        "sprints": "Closing down opponents and recovery runs",
+        "accDec": "Frequent changes of direction for defensive shape",
+        "aerial": "Critical for defending set pieces and long balls",
+        "passing": "Reliability in build-up phase under pressure"
+      }
+    },
+    "masCalculation": {
+      "testMethod": "5-minute run test (Cooper Test variant)",
+      "formula": "MAS (km/h) = Distance covered (m) / 5 (min) * 60 / 1000",
+      "example": "1,500m in 5 minutes = 18 km/h MAS",
+      "eliteTarget": "17.1 - 20.0 km/h",
+      "intervalCalculations": {
+        "workPhase": "100% of MAS",
+        "recoveryPhase": "50% of MAS"
+      }
+    },
+    "exerciseLibraries": {
+      "bilateralCompound": [
+        {"name": "High Bar Back Squat", "muscles": ["Quads", "Glutes", "Adductors"], "phase1": "3×12@65%", "phase2": "4×6@82%", "phase3": "2×3@90%", "tempo": "3-1-X-1", "rest": "180s"},
+        {"name": "Front Squat", "muscles": ["Quads", "Core", "Upper Back"], "phase1": "3×10@60%", "phase2": "4×5@75%", "phase3": "2×4@80%", "tempo": "3-0-X-1", "rest": "150s"},
+        {"name": "Trap Bar Deadlift", "muscles": ["Whole Posterior Chain", "Quads"], "phase1": "3×10@65%", "phase2": "5×4@85%", "phase3": "3×2@92%", "tempo": "2-1-X-0", "rest": "210s"},
+        {"name": "Romanian Deadlift", "muscles": ["Hamstrings", "Glutes"], "phase1": "3×12@55%", "phase2": "4×8@70%", "phase3": "3×6@75%", "tempo": "4-1-X-0", "rest": "120s"},
+        {"name": "Hip Thrust", "muscles": ["Glutes"], "phase1": "3×15@60%", "phase2": "4×8@80%", "phase3": "3×5@85%", "tempo": "2-1-1-1", "rest": "120s"},
+        {"name": "Leg Press (Machine)", "muscles": ["Quads", "Adductors"], "phase1": "4×15@70%", "phase2": "3×10@80%", "phase3": "2×8@85%", "tempo": "3-1-1-0", "rest": "90s"}
+      ],
+      "unilateralLower": [
+        {"name": "Bulgarian Split Squat", "muscles": ["Quads", "Glutes"], "phase1": "3×12 BW", "phase2": "4×6 Heavy", "phase3": "2×5 Power", "tempo": "3-1-X-0", "rest": "90s"},
+        {"name": "S.L. Romanian Deadlift", "muscles": ["Hamstrings", "Glutes"], "phase1": "3×10", "phase2": "3×8", "phase3": "2×6", "tempo": "4-1-1-0", "rest": "60s"},
+        {"name": "Step-Ups (30-40cm)", "muscles": ["Quads", "Glutes"], "phase1": "3×15", "phase2": "3×10 DB", "phase3": "2×6 Explosive", "tempo": "2-0-X-1", "rest": "60s"},
+        {"name": "Reverse Lunges", "muscles": ["Glutes", "Hamstrings"], "phase1": "3×12", "phase2": "4×8 Heavy", "phase3": "3×5 Power", "tempo": "3-1-1-0", "rest": "90s"},
+        {"name": "Lateral Lunges", "muscles": ["Adductors", "Glutes"], "phase1": "3×12", "phase2": "3×10", "phase3": "2×8", "tempo": "2-1-1-0", "rest": "60s"}
+      ],
+      "posteriorChain": [
+        {"name": "Nordic Hamstring Curl", "muscles": ["Hamstrings"], "phase1": "2×5 Assist", "phase2": "3×8 Main", "phase3": "2×4", "tempo": "5-0-X-0", "rest": "120s"},
+        {"name": "Sliding Leg Curl", "muscles": ["Hamstrings"], "phase1": "3×15", "phase2": "3×12", "phase3": "2×10", "tempo": "4-0-1-0", "rest": "60s"},
+        {"name": "Swiss Ball Leg Curl", "muscles": ["Hamstrings", "Core"], "phase1": "3×12", "phase2": "3×10", "phase3": "2×8", "tempo": "2-0-1-2", "rest": "60s"},
+        {"name": "Prone Leg Curl", "muscles": ["Hamstrings"], "phase1": "3×15", "phase2": "4×8", "phase3": "2×8", "tempo": "3-0-1-1", "rest": "90s"}
+      ],
+      "plyometrics": {
+        "footContactsPerSession": {
+          "phase1": {"low": 60, "moderate": 20, "high": 0, "total": 80},
+          "phase2": {"low": 40, "moderate": 40, "high": 20, "total": 100},
+          "phase3": {"low": 20, "moderate": 20, "high": 20, "total": 60}
+        },
+        "weeklyTotal": {
+          "phase2Peak": "180-220 contacts",
+          "matchWeek": "80-100 contacts"
+        },
+        "exercises": [
+          {"name": "Bilateral Box Jumps", "purpose": "Vertical power for aerial duels", "sets": 3, "reps": 5, "rest": "90s"},
+          {"name": "Drop Jumps (30cm)", "purpose": "Reactive agility and strength", "sets": 4, "reps": 5, "gct": "<200ms", "rest": "120s"},
+          {"name": "Standing Broad Jump", "purpose": "Horizontal power for sprint acceleration", "sets": 3, "reps": 5, "rest": "90s"},
+          {"name": "Alternate Leg Bounding", "purpose": "Sprint specific carryover", "sets": 4, "reps": "20m", "rest": "120s"},
+          {"name": "Depth Jumps (40cm)", "purpose": "Extreme power stiffness training", "sets": 4, "reps": 4, "gct": "<180ms", "rest": "180s"}
+        ]
+      },
+      "upperBody": [
+        {"name": "Barbell Bench Press", "muscles": ["Pectoralis Major", "Triceps", "Ant. Deltoid"], "phase1": "3×12@65%", "phase2": "4×6@85%", "phase3": "2×5@75%", "tempo": "3-1-1-0", "rest": "120s"},
+        {"name": "Pull-Ups (Wide)", "muscles": ["Latissimus Dorsi", "Brachialis"], "phase1": "3×Max", "phase2": "4×6 Weighted", "phase3": "2×Max", "tempo": "2-1-1-0", "rest": "120s"},
+        {"name": "Barbell Bent Row", "muscles": ["Lats", "Rhomboids", "Erector Spinae"], "phase1": "3×10@65%", "phase2": "4×6@80%", "phase3": "2×8@75%", "tempo": "2-1-1-0", "rest": "120s"},
+        {"name": "Standing DB Press", "muscles": ["Deltoids", "Core Bracing"], "phase1": "3×12@60%", "phase2": "3×8@75%", "phase3": "2×8@70%", "tempo": "2-1-1-0", "rest": "90s"},
+        {"name": "Face Pulls", "muscles": ["Rear Delts", "Rotator Cuff"], "phase1": "3×15", "phase2": "3×20", "phase3": "2×15", "tempo": "2-1-2-2", "rest": "60s"}
+      ],
+      "core": [
+        {"name": "Pallof Press", "function": "Anti-Rotation", "sets": "3×10/side", "rest": "60s"},
+        {"name": "Copenhagen Plank", "function": "Anti-Lateral Flexion", "sets": "3×30s/side", "rest": "60s"},
+        {"name": "Weighted Plank", "function": "Anti-Extension", "sets": "3×60s", "rest": "60s"},
+        {"name": "Dead Bug (Banded)", "function": "Anti-Extension", "sets": "3×12 reps", "rest": "45s"},
+        {"name": "Ab Wheel Rollout", "function": "Anti-Extension Peak Bracing", "sets": "3×10 reps", "rest": "90s"},
+        {"name": "Hanging Leg Raises", "function": "Flexion/Bracing", "sets": "3×12 reps", "rest": "60s"},
+        {"name": "Med Ball Rotational Throws", "function": "Rotational Power", "sets": "4×6/side", "rest": "90s"}
+      ]
+    },
+    "strengthBenchmarks": {
+      "lifts": [
+        {"lift": "Back Squat", "ratio": "1.8x-2.0x bodyweight", "eliteTarget": "130-145kg"},
+        {"lift": "Trap Bar Deadlift", "ratio": "2.0x-2.2x bodyweight", "eliteTarget": "145-160kg"},
+        {"lift": "Bench Press", "ratio": "1.2x-1.5x bodyweight", "eliteTarget": "85-110kg"},
+        {"lift": "Hip Thrust", "ratio": "2.5x bodyweight", "eliteTarget": "180kg"},
+        {"lift": "CMJ Height", "ratio": "N/A", "eliteTarget": "45cm+"}
+      ]
+    },
+    "warmUpProtocol": {
+      "duration": "12-15 minutes",
+      "phases": [
+        {"order": 1, "name": "Tissue Quality", "duration": "2 min", "activities": ["Foam roll lats", "Foam roll quads", "Foam roll adductors"]},
+        {"order": 2, "name": "Neural Fire", "duration": "3 min", "activities": ["Banded monster walks", "Glute bridges"]},
+        {"order": 3, "name": "Joint Mobilization", "duration": "3 min", "activities": ["Wall ankle mobility", "T-spine rotations", "Spiderman stretches"]},
+        {"order": 4, "name": "Core Bracing", "duration": "2 min", "activities": ["Plank to shoulder tap", "Hollow body hold"]},
+        {"order": 5, "name": "Reactive Primer", "duration": "2 min", "activities": ["Pogo hops", "Light skipping"]}
+      ]
+    },
+    "recoveryProtocols": {
+      "glycogenResynthesis": {
+        "window": "4 hours post-session",
+        "carbIntake": "1.2g/kg body mass per hour",
+        "proteinIntake": "20-25g every 3-4 hours"
+      },
+      "sleepRequirements": {
+        "duration": "8-10 hours",
+        "environment": {
+          "temperature": "18-20°C",
+          "light": "Total darkness"
+        },
+        "blueLightCutoff": "60 minutes before bed"
+      },
+      "hydrotherapy": {
+        "coldWaterImmersion": {"temp": "10-15°C", "duration": "12 minutes", "use": "Post-match or high-intensity"},
+        "contrastBaths": {"protocol": "1m cold / 2m hot x5", "use": "General recovery"},
+        "epsomSaltBath": {"duration": "20 minutes", "use": "Evening prior to sleep"}
+      },
+      "compression": {
+        "boots": "30 minutes at moderate pressure",
+        "garments": "Grade 2 (20-30 mmHg) for 4-6 hours post-training"
+      }
+    },
+    "prehabProtocols": {
+      "nordicHamstring": {
+        "weeks": [
+          {"week": "1-2", "sets": 2, "reps": 5, "frequency": "1x/week"},
+          {"week": "3-4", "sets": 3, "reps": "6-10", "frequency": "2x/week"},
+          {"week": "5-10", "sets": 3, "reps": "12-10-8", "frequency": "3x/week"},
+          {"inSeason": {"sets": 3, "reps": 10, "frequency": "1x/week"}}
+        ]
+      },
+      "copenhagenAdduction": {
+        "level1": "Top leg bent at knee, supported by bench",
+        "level2": "Top leg straight, supported at ankle",
+        "dosage": "Start 2x/week (1x3-5 reps), build to 3x/week (3x15 reps)"
+      },
+      "alfredsonCalf": {
+        "protocol": "3 sets of 15 reps, twice daily, for 12 weeks",
+        "exerciseA": "Straight-leg heel drops (gastrocnemius)",
+        "exerciseB": "Bent-knee heel drops (soleus)",
+        "progression": "Add 5-10kg weight when pain-free"
+      }
+    },
+    "volumeTargets": {
+      "preSeason": {
+        "totalDistance": "40,000-50,000 m/week",
+        "sprintDistance": "1,500-2,000 m/week",
+        "highIntensityAccelDecel": "200-300 events"
+      },
+      "inSeason": {
+        "totalDistance": "25,000-30,000 m/week",
+        "sprintDistance": "600-800 m/week",
+        "highIntensityAccelDecel": "100-150 events"
+      },
+      "md2": {
+        "totalDistance": "4,000-6,000 m",
+        "sprintDistance": "200-300 m",
+        "highIntensityAccelDecel": "40-60 events"
+      }
+    },
+    "hydration": {
+      "timeline": [
+        {"timing": "Matchday -1", "volume": "3-4 Liters", "content": "Water + Electrolytes"},
+        {"timing": "4 Hours Before", "volume": "5-7 ml/kg", "content": "Water, assess urine color (clear)"},
+        {"timing": "2 Hours Before", "volume": "3-5 ml/kg", "content": "Sipping slowly"},
+        {"timing": "15 Min Before", "volume": "200-300ml", "content": "Sports drink (Carbs + Sodium)"}
+      ],
+      "intraSession": {
+        "halftimeVolume": "500ml of 6-9% carbohydrate-electrolyte solution",
+        "sodiumContent": "460-1150mg per Liter",
+        "carbGels": "30-60g per hour"
+      },
+      "postSession": {
+        "replacementRule": "150% of body mass lost",
+        "example": "If lost 1.5kg, consume 2.25L over 4-6 hours"
+      }
+    }
+  },
+  "collins": {
+    "carbohydratePeriodization": {
+      "philosophy": "Fuel for the Work Required (FFTWR)",
+      "targets": [
+        {"load": "Low (Rest/Recovery)", "intake": "3-5 g/kg/day", "strategy": "Train-Low Adaptation"},
+        {"load": "Moderate Intensity (~60 min)", "intake": "5-7 g/kg/day", "strategy": "Maintenance/Fueling"},
+        {"load": "High Intensity (60-180 min)", "intake": "6-10 g/kg/day", "strategy": "Aggressive Fueling"},
+        {"load": "Competition/Match", "intake": "7-12 g/kg/day", "strategy": "Maximal Loading (MD-1)"}
+      ],
+      "glycemicIndex": {
+        "priority": "Low-GI complex carbohydrates",
+        "recommended": ["Porridge oats", "Whole-grain rice", "Buckwheat", "Lentils"],
+        "tip": "Refrigerate cooked starches (pasta, rice, potatoes) to increase resistant starch and lower GI"
+      }
+    },
+    "proteinRequirements": {
+      "targets": [
+        {"context": "General Endurance", "intake": "1.2-2.0 g/kg", "rationale": "Support lean mass and enzyme repair"},
+        {"context": "Strength/Hypertrophy", "intake": "1.6-2.8 g/kg", "rationale": "Maximize muscle tissue synthesis"},
+        {"context": "Injury Rehabilitation", "intake": "2.0+ g/kg", "rationale": "Mitigate atrophy and support repair"},
+        {"context": "Weight Management (Caloric Deficit)", "intake": "2.3-3.1 g/kg FFM", "rationale": "Protect fat-free mass"}
+      ],
+      "distribution": {
+        "frequency": "Every 3-4 hours",
+        "amount": "20-30g per serving",
+        "examples": ["Small chicken breast", "Large serving of Greek yogurt"]
+      },
+      "preSleep": {
+        "recommended": "40g casein protein",
+        "timing": "30 minutes before sleep",
+        "benefits": ["Increase metabolic rate", "Increase muscle strength next morning", "Support body composition"]
+      }
+    },
+    "performancePlate": {
+      "fuellingPlate": {
+        "purpose": "High-intensity training days or pre-match",
+        "protein": "1/3 plate",
+        "carbohydrate": "1/3 plate",
+        "vegetables": "1/3 plate",
+        "description": "Provides glycogen for intensity alongside substrate for repair"
+      },
+      "maintenancePlate": {
+        "purpose": "Rest days or low-intensity recovery",
+        "protein": "1.5 portions",
+        "vegetables": "1.5 portions",
+        "carbohydrate": "Minimal",
+        "focus": "Healthy fats",
+        "description": "Supports muscle repair and satiety without excessive calories"
+      },
+      "handPortioning": [
+        {"component": "Protein", "visual": "Palm of hand", "metric": "25-35g", "goal": "Muscle repair and regeneration"},
+        {"component": "Carbohydrate", "visual": "Cupped handful", "metric": "40-60g", "goal": "Rapid energy and glycogen storage"},
+        {"component": "Vegetables", "visual": "Two handfuls", "metric": "150-200g", "goal": "Micronutrients and antioxidant protection"},
+        {"component": "Healthy Fat", "visual": "Size of thumb", "metric": "10-15g", "goal": "Hormonal health and vitamin absorption"}
+      ]
+    },
+    "matchDayProtocols": {
+      "md1": {
+        "name": "Match Day Minus One",
+        "focus": "Glycogen Loading",
+        "carbTarget": "6-8 g/kg body mass",
+        "example": "70kg player = 420-560g carbs",
+        "recommendation": "Consume at least half during evening meal for maximal overnight storage"
+      },
+      "md": {
+        "name": "Match Day",
+        "goals": ["Maintain blood glucose", "Prevent hunger", "Ensure optimal hydration"],
+        "preMatchMeal": {
+          "timing": "3-4 hours before kick-off",
+          "content": "1-3 g/kg easy-to-digest carbohydrates",
+          "purpose": "Restore liver glycogen depleted during overnight fast"
+        },
+        "inGameFueling": {
+          "target": "30-60g carbs per hour",
+          "breakdown": {
+            "warmup": "20-30g",
+            "halftime": "20-40g"
+          },
+          "preferred": ["Isotonic drinks", "Gels"],
+          "rationale": "Reduce gastrointestinal symptoms"
+        }
+      },
+      "md1": {
+        "name": "Match Day Plus One",
+        "focus": "The 3 Rs of Recovery",
+        "replenish": {
+          "timing": "First 4 hours post-match",
+          "target": "1.2 g/kg/h high-GI carbohydrates",
+          "preferred": "Sucrose (contains fructose for liver glycogen)"
+        },
+        "repair": {
+          "target": "0.3-0.4 g/kg high-quality protein",
+          "purpose": "Begin muscle remodeling"
+        },
+        "rehydrate": {
+          "target": "125-150% of volume lost",
+          "measurement": "Difference between pre-match and post-match weight"
+        }
+      }
+    },
+    "hydration": {
+      "sweatRates": {
+        "range": "0.3-3.0 L/hour",
+        "factors": ["Intensity", "Clothing", "Environmental conditions"]
+      },
+      "dehydrationImpact": "2% body mass loss significantly impairs high-intensity sprints and technical skills",
+      "saltySweaters": {
+        "identification": "High sodium concentration in sweat",
+        "risk": "Electrolyte imbalances and cramping with water alone",
+        "solution": "Sodium-rich drinks or electrolyte tablets"
+      },
+      "markers": [
+        {"marker": "Body Weight Change", "indication": "Loss >1-2% BM", "action": "Increase fluid intake by 1.5x loss"},
+        {"marker": "Urine Color", "indication": "Dark yellow or amber", "action": "Gradual intake of 500ml water"},
+        {"marker": "Thirst Sensation", "indication": "Strong urge to drink", "action": "Proactive sipping of electrolyte drink"},
+        {"marker": "Specific Gravity (Urine)", "indication": "Elevated osmolarity", "action": "Systematic rehydration protocol"}
+      ],
+      "preExercise": {
+        "target": "Euhydration",
+        "protocol": "500ml (5-7 ml/kg) 2 hours before event",
+        "rationale": "Allow excess to be passed as urine"
+      }
+    },
+    "supplements": {
+      "caffeine": {
+        "dose": "3-6 mg/kg body mass",
+        "timing": "45-60 minutes before exercise",
+        "mechanism": "Competes with adenosine, reduces perception of fatigue",
+        "warning": "Doses >9 mg/kg provide no additional benefit and may cause jitters/sleep disruption"
+      },
+      "beetrootJuice": {
+        "activeCompound": "Nitrates",
+        "dose": "400-600 mg nitrate",
+        "timing": "2-3 hours before exercise",
+        "benefits": ["Improved O2 efficiency", "Improved blood flow", "Reduced oxygen cost of exercise"]
+      },
+      "tartCherryJuice": {
+        "activeCompounds": ["Anthocyanins", "Melatonin"],
+        "dose": "30ml concentrate x2",
+        "benefits": ["Anti-inflammatory", "Reduced muscle soreness", "Sleep aid"]
+      },
+      "creatine": {
+        "dose": "3-5g daily",
+        "mechanism": "Phosphocreatine for ATP resynthesis",
+        "benefit": "Power output"
+      },
+      "betaAlanine": {
+        "dose": "3.2-6.4g daily",
+        "mechanism": "Carnosine precursor",
+        "benefit": "Intracellular buffering"
+      }
+    },
+    "recipes": {
+      "fuelling": [
+        {"name": "Mexican Chicken Stew with Quinoa & Beans", "goal": "Fuelling", "protein": 33.4, "carbs": 34.7, "fat": 6.0, "kcal": 336},
+        {"name": "Moroccan Chicken with Sweet Potato Mash", "goal": "Fuelling", "protein": 39.0, "carbs": 59.0, "fat": 9.0, "kcal": 460},
+        {"name": "Thai Prawn & Ginger Noodles", "goal": "Fuelling", "protein": 24.0, "carbs": 59.0, "fat": 9.0, "kcal": 426},
+        {"name": "Mexican Beans & Avocado on Toast", "goal": "Fuelling", "protein": 12.0, "carbs": 30.0, "fat": 19.0, "kcal": 368}
+      ],
+      "maintenance": [
+        {"name": "Crab & Asparagus Omelette", "goal": "Recovery", "description": "High-protein, low-carb"},
+        {"name": "Salmon Pasta with Peas", "goal": "Recovery", "protein": 25.0, "carbs": 44.0, "fat": 19.0, "kcal": 463},
+        {"name": "Spicy Chicken & Avocado Wraps", "goal": "Recovery", "protein": 29.0, "carbs": 32.0, "fat": 16.0, "kcal": 403},
+        {"name": "Cajun Blackened Chicken with Supergreen Quinoa", "goal": "Recovery", "protein": 33.0, "description": "Spinach, mint, coriander purée with pomegranate"}
+      ],
+      "breakfast": [
+        {"name": "Apple & Linseed Porridge", "goal": "Fuelling", "kcal": 236, "description": "100g oats, grated apples, skimmed milk, ground linseed, probiotic yogurt"}
+      ]
+    },
+    "agingNutrition": {
+      "sarcopenia": {
+        "onset": "Begins in 30s, accelerates thereafter",
+        "mechanism": "Muscles become anabolically resistant",
+        "proteinIncrease": "Minimum 1.2 g/kg for aging population"
+      },
+      "metabolicFlexibility": {
+        "recommendation": "Strictly marry carbohydrate intake to activity levels",
+        "sedentaryDays": "Remove carbs at dinner, replace with larger protein and vegetables"
+      },
+      "omega3": {
+        "sources": ["Salmon", "Mackerel", "Sardines"],
+        "benefits": ["Cardiovascular health", "Anti-inflammatory", "Lower risk of heart disease and arthritis"]
+      }
+    },
+    "energyExpenditure": {
+      "components": [
+        {"component": "Resting Metabolic Rate (RMR)", "percentage": "60-75%", "function": "Basal cellular and vital organ function at rest"},
+        {"component": "Thermic Effect of Food (TEF)", "percentage": "~10%", "function": "Energy required for digestion and absorption"},
+        {"component": "Physical Activity", "percentage": "15-30%+", "function": "Movement, exercise, thermoregulation"}
+      ],
+      "youthRequirements": {
+        "U12": "~2800 kcal/day",
+        "U18": "~3500 kcal/day",
+        "note": "Can exceed senior Premier League demands"
+      }
+    }
+  },
+  "abrahams": {
+    "corePrinciples": {
+      "noLimitAttitude": "Reject fixed self-assessments, view potential as boundless through intentional effort",
+      "gameFace": "Mental persona encapsulating athlete's best competitive state, built from best historical performances",
+      "frontBrain": "Center for rational decision-making and tactical execution - must remain active",
+      "emotionalBrain": "Must be kept in check during performance",
+      "confidenceMechanism": "Constructed through deliberate interaction between memory, imagination, and perception"
+    },
+    "mentalTools": [
+      {
+        "name": "Mindset Statement",
+        "whenToUse": "Immediately upon waking",
+        "duration": "2 minutes",
+        "protocol": "Recite pre-written statement of professional intent. Focus on 'Look' and 'Feel'",
+        "example": "I am vocal, alert, and tactically dominant",
+        "purpose": "Establish a blueprint for professional identity"
+      },
+      {
+        "name": "BAM Trigger (Body-Action-Move)",
+        "whenToUse": "Start of training session",
+        "duration": "1 minute",
+        "protocol": "Body: Correct posture. Action: Choose first task. Move: Initiate physical work with intensity",
+        "purpose": "Rapidly enter present performance state"
+      },
+      {
+        "name": "Match Script Viz",
+        "whenToUse": "Pre-trial/trial match",
+        "duration": "5 minutes",
+        "protocol": "Visualize 3 controllable tasks: 1. Scanning, 2. First touch forward, 3. Defensive positioning",
+        "purpose": "Reduce anxiety by focusing on execution, not outcomes"
+      },
+      {
+        "name": "Post-Session Scaling",
+        "whenToUse": "End of daily training",
+        "duration": "3 minutes",
+        "protocol": "Rate performance 1-10. If score is low (e.g., 4), ask: 'Why as high as a 4?' Focus on positives",
+        "purpose": "Reframe failure and maintain self-belief"
+      },
+      {
+        "name": "Confidence Reel",
+        "whenToUse": "Mid-day quiet time",
+        "duration": "3 minutes",
+        "protocol": "Close eyes and replay 3 'best bits' from career. Make images big, bold, and bright",
+        "purpose": "Reinforce neural pathways associated with success"
+      },
+      {
+        "name": "ANT Squash (SPOT-STOP-SHIFT)",
+        "whenToUse": "When frustration hits",
+        "duration": "30 seconds",
+        "protocol": "Spot the negative thought. Use mental STOP sign. Shift focus to 'Next Instruction'",
+        "purpose": "Halt negative emotional hijack and return to front brain"
+      },
+      {
+        "name": "Solo-Mastery Protocol",
+        "whenToUse": "Training alone",
+        "duration": "2 minutes",
+        "protocol": "Set one 'Stretch Goal' for session (e.g., 'Every pass must be with non-dominant foot')",
+        "purpose": "Maintain mental intensity without teammates"
+      },
+      {
+        "name": "CDM Clock Scan",
+        "whenToUse": "During technical drills",
+        "duration": "Ongoing",
+        "protocol": "Every 5 seconds, turn head 90 degrees to simulate scanning the 'hidden pitch'",
+        "purpose": "Develop positional awareness and perceptual habits"
+      },
+      {
+        "name": "Regulated Breathing",
+        "whenToUse": "Pre-trial/Pressure situations",
+        "duration": "2 minutes",
+        "protocol": "Inhale 4s, hold 4s, exhale 4s, hold 4s. Repeat until heart rate stabilizes",
+        "purpose": "Control physiological stress and maintain composure"
+      },
+      {
+        "name": "Evening Win Log",
+        "whenToUse": "Before sleep",
+        "duration": "3 minutes",
+        "protocol": "Write down 3 technical or mental 'wins' from the day. Focus on effort and attitude",
+        "purpose": "Prime brain for positive recovery and sleep"
+      }
+    ],
+    "dailyCheckIn": {
+      "questions": [
+        {"question": "Mental Intent", "scale": "1-5", "low": "Distracted", "high": "Pinpoint Focus", "measures": "Readiness for 'Intentional Training'"},
+        {"question": "Self-Belief", "scale": "1-5", "low": "Significant Doubt", "high": "Total Certainty", "measures": "Current level of 'Soccer Image' strength"},
+        {"question": "Resilience/Stress", "scale": "1-5", "low": "Overwhelmed", "high": "Completely Calm", "measures": "Control over ANTs and external uncertainty"},
+        {"question": "Body Controller", "scale": "1-5", "low": "Lethargic/Heavy", "high": "Alert/Explosive", "measures": "Physiological-psychological alignment"}
+      ],
+      "adaptiveTraining": [
+        {"condition": "Low Motivation (1-2/5)", "action": "Shift to 'Flow and Success' - high-reward, high-success drills for dopamine response"},
+        {"condition": "Low Confidence (1-2/5)", "action": "5-minute Confidence Visualization before session, focus on 'Controllable' tasks"},
+        {"condition": "High Stress (1-2/5)", "action": "Shorten session, emphasize Regulated Breathing and Front Brain activation"}
+      ]
+    },
+    "mentalCues": {
+      "beforeTraining": [
+        {"cue": "Game Face On", "when": "Walking onto pitch", "purpose": "Immediate identity shift to competitor"},
+        {"cue": "Practice on Purpose", "when": "First drill", "purpose": "Commitment to 'Intentional Intensity'"},
+        {"cue": "Own the Pitch", "when": "During warm-up", "purpose": "Asserting dominance and responsibility"},
+        {"cue": "Scan and Plan", "when": "First technical touch", "purpose": "Priming visual engine for CDM duties"},
+        {"cue": "Front Brain Active", "when": "Mental prep", "purpose": "Choosing rational execution over emotion"}
+      ],
+      "duringHardSessions": [
+        {"cue": "Squash the ANT", "when": "After a mistake", "purpose": "Immediate neutralization of negative thoughts"},
+        {"cue": "Next Instruction", "when": "After a failure", "purpose": "Rapidly refocusing on immediate future"},
+        {"cue": "Embrace the Burn", "when": "Physical fatigue", "purpose": "Reframing discomfort as sign of progress"},
+        {"cue": "Head on a Swivel", "when": "Between reps", "purpose": "Habitual scanning for perceptual awareness"},
+        {"cue": "Alert and Vocal", "when": "Training alone", "purpose": "Using voice to maintain presence and intensity"}
+      ],
+      "beforeMatchTrial": [
+        {"cue": "Controllables Only", "when": "Tunnel entry", "purpose": "Detaching from external scouts/result"},
+        {"cue": "Shoulders Back, Toes On", "when": "Pre-whistle", "purpose": "Physiological trigger for confidence"},
+        {"cue": "Follow the Script", "when": "Pre-whistle", "purpose": "Commitment to pre-planned tactical roles"},
+        {"cue": "Challenge, Not Threat", "when": "National Anthem/Pre-game", "purpose": "Reframing pressure as opportunity"},
+        {"cue": "Quiet Mind, Fast Feet", "when": "Final prep", "purpose": "Balancing composure with explosiveness"}
+      ],
+      "afterBadDay": [
+        {"cue": "Clear the Reel", "when": "Post-session", "purpose": "Mentally erasing the day's errors"},
+        {"cue": "Find the 4", "when": "During reflection", "purpose": "Identifying positives to build upon"},
+        {"cue": "Patience is Professional", "when": "Post-reflection", "purpose": "Reaffirming belief in long-term process"},
+        {"cue": "Process > Outcome", "when": "Evening", "purpose": "Detaching worth from day's club news"},
+        {"cue": "Tomorrow is Day One", "when": "Before sleep", "purpose": "Complete mental reset for next cycle"}
+      ]
+    },
+    "visualizationScripts": {
+      "preMatchTrial": {
+        "name": "Pre-Match/Trial Visualization",
+        "duration": "5 minutes",
+        "steps": [
+          {"step": 1, "name": "Preparation", "duration": "30s", "details": "Sit or lie down. Use Box Breathing (4-4-4-4) to settle nervous system"},
+          {"step": 2, "name": "Sensory Immersion", "duration": "1m", "details": "Visualize trial pitch in HD. See grass colors, opposition movement. Hear ball thud, defender calls. Feel Game Face - composed but aggressive"},
+          {"step": 3, "name": "CDM Match Script", "duration": "2.5m", "scenarios": [
+            "Intercept and Transition: See opposition pass into Zone 14. Step out, intercept cleanly, play crisp line-breaking pass forward",
+            "The Second Ball: Long ball contested. Position perfectly to win second ball, use low center of gravity to hold off opponent, retain possession",
+            "Defensive Screening: Opposition on fast break. Constantly scanning, pointing to organize backline, cut passing lane to striker"
+          ]},
+          {"step": 4, "name": "Failure Recovery", "duration": "30s", "details": "Visualize misplaced pass. Use Squash technique, keep head up, win ball back within 5 seconds"},
+          {"step": 5, "name": "Activation", "duration": "15s", "details": "Repeat Mindset Statement, stand up with alert body language"}
+        ]
+      },
+      "preTraining": {
+        "name": "Pre-Training Visualization",
+        "duration": "2 minutes",
+        "steps": [
+          {"step": 1, "name": "The Intent", "duration": "30s", "details": "Visualize specific Mastery Goal for session (e.g., 'Perfect first touch into space')"},
+          {"step": 2, "name": "Repetition Mastery", "duration": "1m", "details": "See yourself performing technical drills with Intentional Intensity. Watch every movement - foot placement, follow-through, recovery"},
+          {"step": 3, "name": "Internalization", "duration": "30s", "details": "Feel neurological 'click' of getting drill right. See ball hitting target every time. Open eyes and start first drill immediately"}
+        ]
+      },
+      "confidenceVisualization": {
+        "name": "Confidence Visualization",
+        "duration": "3 minutes",
+        "steps": [
+          {"step": 1, "name": "Highlight Reel", "duration": "1.5m", "details": "Replay three 'best bits' from career. Make images bright, bold, exciting. Focus on feeling of dominance"},
+          {"step": 2, "name": "Identity Anchor", "duration": "1m", "details": "Visualize Animal Persona (dominant cheetah, prowling wolf). See energy infusing current physical body"},
+          {"step": 3, "name": "Future Projection", "duration": "30s", "details": "Briefly see yourself performing at highest level - Premier League stadium, commanding midfield. Anchor certainty into present"}
+        ]
+      }
+    },
+    "journalPrompts": [
+      {"prompt": "What would my 'Game Face' do in today's specific challenge?", "purpose": "Persona alignment and identity reinforcement", "timing": "Pre-Training"},
+      {"prompt": "List 3 things you controlled today independent of club news.", "purpose": "Agency reinforcement and outcome detachment", "timing": "Post-Training"},
+      {"prompt": "Describe today's best pass in vivid detail (See it, feel it, hear it).", "purpose": "Neural coding of elite technical execution", "timing": "Evening"},
+      {"prompt": "What is one 'ANT' you squashed today? How did you shift your focus?", "purpose": "Resilience tracking and tactical recovery", "timing": "Post-Training"},
+      {"prompt": "If a scout watched your attitude today, what would they report?", "purpose": "External perspective and identity check", "timing": "Post-Training"},
+      {"prompt": "What are 3 'Mastery Goals' for tomorrow's solo session?", "purpose": "Planning intent and focus narrowing", "timing": "Evening"},
+      {"prompt": "Which world-class CDM did you emulate today? What was the result?", "purpose": "Tactical modeling and positional study", "timing": "Post-Training"},
+      {"prompt": "What are you going to do tomorrow if your training goes wrong?", "purpose": "Proactive coping and failure preparation", "timing": "Evening"},
+      {"prompt": "How did your 'Front Brain' help you solve a problem today?", "purpose": "Cognitive awareness and decision-making study", "timing": "Post-Training"},
+      {"prompt": "Write a message to your future self about the resilience you're building.", "purpose": "Long-term vision and purpose anchoring", "timing": "Weekly Reflection"}
+    ],
+    "freeAgentStrategies": [
+      {
+        "challenge": "Motivation Without Team Structure",
+        "strategy": "Intentional Training Model - You are your own Head of Performance",
+        "actions": [
+          "Treat every solo session as Scheduled Professional Engagement",
+          "Wear full kit",
+          "Use whistle or timer",
+          "Set specific Mastery Goals"
+        ]
+      },
+      {
+        "challenge": "Dealing with Trial Rejection",
+        "strategy": "Process Recovery - Detach self-worth from external evaluation",
+        "actions": [
+          "Allow exactly 15 minutes of frustration",
+          "Open journal and ask: 'What 2 technical/mental adjustments can I make?'",
+          "Shift focus to Next Instruction immediately"
+        ]
+      },
+      {
+        "challenge": "Maintaining Confidence When 'Unwanted'",
+        "strategy": "Build Inner Confidence through Highlight Reel",
+        "actions": [
+          "Spend 3 minutes every morning watching own video highlights",
+          "Remind brain: 'The talent exists; opportunity is a matter of timing'"
+        ]
+      },
+      {
+        "challenge": "Disciplined Solo Training",
+        "strategy": "Fighter vs. Victim choice",
+        "actions": [
+          "Ask Bill Beswick questions: 'What do I want? How badly? How much am I willing to suffer?'",
+          "Use Body Controller (chest up, on toes) even when alone"
+        ]
+      },
+      {
+        "challenge": "Handling Uncertainty",
+        "strategy": "Controllables Shield",
+        "actions": [
+          "When 'Where will I be?' thoughts arise, use STOP-SHIFT",
+          "Shift focus to: 'What will my first touch be in next drill?'",
+          "Control next 60 seconds, not next 60 days"
+        ]
+      },
+      {
+        "challenge": "Framing Period as Growth",
+        "strategy": "Reframe 'The Waiting Room' as 'The Crucible'",
+        "actions": [
+          "Identify weakness club environment usually masks",
+          "Commit to dominating that specific area"
+        ]
+      },
+      {
+        "challenge": "Daily Habits for Resilience",
+        "strategy": "The Professional Routine",
+        "actions": [
+          "Sleep, nutrition, mental training non-negotiable",
+          "Use Evening Win Log to end day on high note"
+        ]
+      }
+    ],
+    "confidenceComponents": [
+      {"component": "Memory Reinforcement", "function": "Neural coding of past success", "application": "Replaying successful interceptions and line-breaking passes"},
+      {"component": "Visual Imagination", "function": "Pre-activation of motor pathways", "application": "Visualizing perfect positional screening against elite opposition"},
+      {"component": "Cognitive Perception", "function": "Reframing stress as challenge", "application": "Viewing high-stakes trial as opportunity to dominate"}
+    ],
+    "processControllables": {
+      "description": "Focus on what can be controlled, not outcomes",
+      "examples": [
+        "Consistent scanning frequency (every 3-5 seconds)",
+        "Maintaining alert body shape (shoulders back, on toes)",
+        "Vocal intensity and communication",
+        "Execution of Match Script regardless of scoreline"
+      ]
+    },
+    "antManagement": {
+      "definition": "Automatic Negative Thoughts",
+      "protocol": "SPOT, STOP, SHIFT",
+      "steps": [
+        "SPOT: Identify emergence of negative thought (e.g., 'I won't find a club')",
+        "STOP: Use mental or physical trigger to halt the thought",
+        "SHIFT: Redirect attention toward tangible, controllable task"
+      ]
+    },
+    "billBeswickQuestions": [
+      "What do I want?",
+      "How badly do I want it?",
+      "How much am I willing to suffer?"
+    ]
+  }
+}

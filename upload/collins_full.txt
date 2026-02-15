@@ -1,0 +1,513 @@
+
+--- Page 1 ---
+Physiological Architecture and Strategic
+Substrate Periodization: An
+Investigation into the James Collins
+Sports Nutrition System
+The Evolution of Performance Nutrition and the
+Arsenal Framework
+The contemporary landscape of elite sports nutrition has undergone a profound transformation,
+evolving from a secondary concern often managed by medical staff to a central pillar of athletic
+performance. This paradigm shift is exemplified by the work of James Collins, whose
+methodologies at Arsenal FC and with the England and France national football teams have
+defined a new era of evidence-led practice. Historically, nutrition in professional football was
+viewed through a prism of restriction, with practitioners often perceived as "food police" whose
+primary function was to identify prohibited items. However, the recruitment of specialized
+performance nutritionists, catalyzed by forward-thinking coaches like Arsène Wenger—who
+championed nutrition as early as the 1980s at AS Monaco—initiated a shift toward a "food as
+fuel" philosophy.
+Under this framework, the athlete is viewed as a high-performance engine requiring specific
+substrate availability to meet the metabolic demands of varied training loads. The transition from
+general dietary advice to highly individualized, periodized protocols has significantly influenced
+the success of elite organizations. Collins’ seven-season tenure at Arsenal FC involved building
+an integrated infrastructure that extended from the first team to the academy and ladies’ teams,
+ensuring that nutritional education and competency frameworks were embedded at every
+developmental stage. This systemic approach recognizes that energy expenditure increases
+significantly with age; research indicates that U12 players may exert approximately 2800 kcal
+\cdot day^{-1}, a figure that rises to 3500 kcal \cdot day^{-1} in U18 players, occasionally
+exceeding the demands of senior Premier League professionals. Failure to meet these
+demands in youth populations can lead to severe health and performance consequences,
+underscoring the necessity of the "competency framework" utilized by the Intra Performance
+Group to educate young athletes.
+The publication of the UEFA Expert Group Statement on Nutrition in Elite Football in 2020
+marked a milestone in the formalization of these principles. Co-led by Collins and involving 31
+experts across nine countries, this consensus document updated decade-old guidelines to
+reflect the increased physical and technical demands of the modern game. The game has seen
+a marked increase in high-intensity running and sprinting distances, necessitating a more
+sophisticated approach to carbohydrate and protein management. This expert statement
+endorses a "food first" philosophy, prioritizing whole-food sources while acknowledging the
+strategic role of supplementation in specific high-performance scenarios.
+Metabolic Bioenergetics and Substrate Utilization
+
+--- Page 2 ---
+Pathways
+To comprehend the James Collins system, one must first analyze the fundamental bioenergetics
+of the human body. Energy expenditure is not a static variable but a dynamic interplay of three
+primary avenues. The largest component is the Resting Metabolic Rate (RMR), which accounts
+for 60-75% of total daily output and supports basal physiological functions such as cellular
+maintenance and organ operation. The Thermic Effect of Food (TEF) utilizes approximately 10%
+of energy for digestion and nutrient processing, while physical activity remains the most variable
+component, offering the greatest lever for increasing energy output.
+The body’s primary energy currency, adenosine triphosphate (ATP), is generated through the
+oxidation of macronutrients. Carbohydrates, stored as glycogen in the liver and muscles, are the
+primary rapid energy source for high-intensity exercise. Fats provide a more concentrated
+energy source—9 kcal \cdot g^{-1} compared to 4 kcal \cdot g^{-1} for carbohydrates—and are
+the preferred fuel for lower-intensity activities. Protein, while capable of being used as fuel, is
+primarily dedicated to the repair and building of tissues. The Collins system emphasizes "energy
+balance"—matching intake to daily needs to avoid chronic deficits (underfuelling) or surpluses
+(overfuelling).
+Component of Energy Estimated Percentage Primary Physiological Function
+Expenditure
+Resting Metabolic Rate (RMR) 60–75% Basal cellular and vital organ
+function at rest
+Thermic Effect of Food (TEF) ~10% Energy required for digestion
+and absorption
+Physical Activity 15–30%+ Movement, exercise, and
+thermoregulation
+The concept of "fueling with intent" requires an understanding of how the body switches
+between these fuel sources. During low-intensity exercise, such as walking or a steady jog, the
+body’s "fat burning" furnace is the primary energy producer. However, as intensity increases
+toward the high-intensity interval training (HIIT) or sprinting seen in elite sport, the metabolic
+system rapidly shifts to carbohydrate oxidation. Because glycogen stores are finite, their
+depletion leads to the phenomenon known as "hitting the wall" in endurance sports or a decline
+in technical accuracy and sprinting speed in football.
+Carbohydrate Periodization: The "Fuel for the Work
+Required" Paradigm
+The central tenet of the Collins system is the "fuel for the work required" (FFTWR) model, also
+referred to as carbohydrate periodization. This strategy involves the deliberate manipulation of
+carbohydrate availability to match the specific demands of a training session or competitive
+event. By adjusting carbohydrate intake day-by-day and meal-by-meal, athletes can optimize
+both performance intensity and the physiological adaptations triggered by training.
+The Mechanism of Nutritional Periodization
+Traditional sports nutrition often advocated for a consistently high-carbohydrate diet. The
+FFTWR model challenges this by recognizing that "training low"—performing low-to-moderate
+
+--- Page 3 ---
+intensity sessions with reduced glycogen stores—can enhance training adaptations. This state
+of reduced carbohydrate availability acts as a molecular signal, up-regulating the pathways
+responsible for mitochondrial biogenesis and fat oxidation. Conversely, high-intensity sessions
+and matches are always performed with "high" carbohydrate availability to ensure that
+performance is not compromised.
+Physical Load / Activity Level Recommended Carbohydrate Strategy
+Intake (g \cdot kg^{-1} \cdot
+day^{-1})
+Low (Rest / Recovery) 3–5 "Train-Low" Adaptation
+Moderate Intensity (~60 min) 5–7 Maintenance / Fueling
+High Intensity (60–180 min) 6–10 Aggressive Fueling
+Competition / Match 7–12 Maximal Loading (MD-1)
+Preparation
+Glycemic Index and Energy Stability
+The quality of carbohydrates is as critical as the quantity. The Collins system prioritizes
+low-Glycemic Index (GI) complex carbohydrates for sustained energy release. Foods such as
+porridge oats, whole-grain rice, buckwheat, and lentils provide a slow drip of glucose into the
+bloodstream, avoiding the insulin spikes associated with simple sugars. An innovative
+recommendation within the system is the refrigeration of cooked starches; cooling pasta, rice,
+and potatoes after cooking increases their resistant starch content and lowers their GI, providing
+more stable energy levels.
+Protein Architecture: Remodeling and Sarcopenia
+Mitigation
+While carbohydrates provide the energy for work, protein is the substrate for repair. The James
+Collins system emphasizes that muscle tissue is in a state of constant turnover, with muscle
+protein synthesis (MPS) and muscle protein breakdown (MPB) occurring simultaneously. For
+athletes, the objective is to maintain a positive net protein balance to facilitate muscle
+remodeling and adaptation.
+Protein Targets and Distribution
+Elite athletes require significantly more protein than the general population. While the standard
+RDA is 0.8 g \cdot kg^{-1}, Collins and the UEFA expert group recommend ranges between 1.6
+and 2.2 g \cdot kg^{-1} for professional footballers. During periods of caloric restriction—often
+termed "leaning up"—protein requirements may rise as high as 2.3 to 3.1 g \cdot kg^{-1} of
+fat-free mass to protect lean tissue from breakdown.
+Crucially, the system advocates for the even distribution of protein throughout the day. Rather
+than consuming a large bolus at dinner, athletes are encouraged to consume approximately
+20-30g of high-quality protein (the equivalent of a small chicken breast or a large serving of
+low-fat Greek yogurt) at 3-hour to 4-hour intervals. This strategy ensures that MPS is maximally
+stimulated multiple times daily.
+
+--- Page 4 ---
+Training Context Protein Requirement (g \cdot Rationale
+kg^{-1})
+General Endurance 1.2–2.0 Support lean mass and enzyme
+repair
+Strength / Hypertrophy 1.6–2.8 Maximize muscle tissue
+synthesis
+Injury Rehabilitation 2.0+ Mitigate atrophy and support
+repair
+Weight Management (Caloric 2.3–3.1 Protect fat-free mass
+Deficit)
+The Pre-Sleep Nutrition Window
+One of the most impactful insights from the Collins methodology is the utilization of the
+overnight window for recovery. Research indicates that muscle adaptation largely occurs during
+sleep. The system recommends a pre-bed protein feeding—ideally 40g of casein protein, which
+digests slowly—approximately 30 minutes before sleep. This has been shown to increase
+metabolic rate and muscle strength the following morning, while supporting optimal body
+composition over the long term.
+The Performance Plate: Visual Literacy in Nutritional
+Design
+To translate complex macronutrient targets into daily habits, Collins developed the "Performance
+Plate" framework. This visual tool allows athletes to build balanced meals based on their training
+demands without the need for meticulous caloric tracking. The plate is divided into specific
+proportions of "Fuel" (carbohydrates), "Maintenance" (protein), and "Protection" (micronutrients
+and healthy fats).
+Plate Archetypes: Fuelling vs. Maintenance
+The system utilizes two primary plate configurations:
+● The Fuelling Plate: This plate is designed for high-intensity training days or pre-match
+preparation. It is divided into three equal sections: one-third protein, one-third
+carbohydrate, and one-third vegetables/fruits. This provides the necessary glycogen for
+intensity alongside the substrate for repair.
+● The Maintenance Plate: For rest days or low-intensity recovery sessions, the
+carbohydrate portion is significantly reduced. This plate consists of 1.5 portions of protein
+and 1.5 portions of vegetables, with a focus on healthy fats. This configuration supports
+muscle repair and satiety while preventing excessive caloric intake when expenditure is
+low.
+Hand-Based Portioning and Metric Conversion
+For ease of use, the system utilizes the athlete’s hand as a measuring tool. A single portion of
+protein is roughly the size of the palm; a portion of carbohydrate is a cupped handful; a portion
+of vegetables is two handfuls; and a portion of healthy fat is the size of the thumb.
+
+--- Page 5 ---
+| Component | Visual Portion | Metric Equivalent (Approx.) | Functional Goal | | :--- | :--- | :--- | :---
+| | Protein | Palm of hand | 25–35g | Muscle repair and regeneration | | Carbohydrate | Cupped
+handful | 40–60g | Rapid energy and glycogen storage | | Vegetables | Two handfuls |
+150–200g | Micronutrients and antioxidant protection | | Healthy Fat | Size of thumb | 10–15g |
+Hormonal health and vitamin absorption |
+The Professional Football Microcycle: Strategic
+Protocols
+The application of these principles is most evident in the professional football microcycle, which
+is categorized by its proximity to a match (Match Day Minus One, Match Day, Match Day Plus
+One).
+Match Day Minus One (MD-1): Glycogen Loading
+On the day before a game, training volume is typically tapered to ensure recovery. The
+nutritional focus shifts to aggressive carbohydrate loading to maximize muscle and liver
+glycogen stores. Players aim for an intake of 6-8 g/kg of body mass. For a 70kg player, this
+equates to 420-560g of carbohydrates. The system recommends consuming at least half of
+these carbohydrates during the evening meal to ensure maximal storage overnight.
+Match Day (MD): Performance Execution
+On the day of competition, the goals are to maintain blood glucose, prevent hunger, and ensure
+optimal hydration.
+● Pre-Match Meal: This meal should be consumed 3-4 hours prior to kick-off and contain
+1-3 g/kg of easy-to-digest carbohydrates. This is essential for restoring liver glycogen
+depleted during the overnight fast, particularly for early afternoon kick-offs.
+● In-Game Fueling: To prevent "bonking" or a drop in technical performance, players are
+encouraged to ingest 30-60g of carbohydrates per hour. This can be split into 20-30g
+during the warm-up and 20-40g at half-time. Isotonic drinks and gels are preferred to
+reduce gastrointestinal symptoms.
+Match Day Plus One (MD+1): The 3 Rs of Recovery
+Recovery is structured around the "3 Rs" model: Replenish, Repair, and Rehydrate.
+● Replenish: In the first 4 hours post-match, players should consume high-GI
+carbohydrates at a rate of 1.2 g/kg/h to kickstart glycogen resynthesis. Sucrose is often
+preferred as it contains fructose, which more effectively restores liver glycogen than
+glucose alone.
+● Repair: Co-ingestion of high-quality protein (0.3-0.4 g/kg) is critical to begin the muscle
+remodeling process.
+● Rehydrate: Fluid loss must be replaced by drinking 125-150% of the volume lost
+(measured by the difference between pre-match and post-match weight).
+
+--- Page 6 ---
+Hydration Science and Individualized Sweat Profiling
+Hydration is a fundamental underpin of performance, affecting both physical capacity and
+cognitive decision-making. A loss of just 2% of body mass through sweat can significantly impair
+an athlete’s ability to perform high-intensity sprints and technical skills. The James Collins
+system moves beyond "drinking to thirst," advocating for proactive, individualized hydration
+strategies.
+The Hydration Matrix and Sweat Losses
+Sweat rates vary wildly among athletes, ranging from 0.3 to 3.0 liters \cdot hour^{-1} depending
+on intensity, clothing, and environmental conditions. Collins emphasizes the importance of
+identifying "salty sweaters"—athletes who lose high concentrations of sodium in their sweat. For
+these individuals, replacing fluid with water alone can lead to electrolyte imbalances and
+cramping; the addition of sodium-rich drinks or electrolyte tablets is required to facilitate fluid
+retention and nerve function.
+Hydration Marker Indication of Dehydration Corrective Action
+Body Weight Change Loss of >1–2% BM Increase fluid intake by 1.5x
+loss
+Urine Color Dark yellow or amber Gradual intake of 500ml water
+Thirst Sensation Strong urge to drink Proactive sipping of electrolyte
+drink
+Specific Gravity (Urine) Elevated osmolarity Systematic rehydration protocol
+### Pre-Exercise and In-Competition Protocols
+The system recommends starting exercise in a state of "euhydration." This is achieved by
+drinking approximately 500ml of fluid (5-7 ml/kg) two hours before the event, allowing excess to
+be passed as urine. During the race or match, the goal is to match fluid loss as closely as
+possible without over-hydrating, which can lead to bloating or hyponatremia.
+## Ergogenic Aids: The Strategic Use of Functional Foods
+In the search for "marginal gains," the James Collins system utilizes a specific suite of
+evidence-based supplements and functional foods. These are not used as a substitute for a
+healthy diet but as a targeted layer to enhance specific physiological outcomes.
+Caffeine: Lowering the Perception of Effort
+Caffeine is a cornerstone ergogenic aid in the Collins system. By competing with adenosine for
+receptors in the central nervous system, caffeine mitigates the psychological sensation of
+fatigue and pain. Dosages of 3-6 mg/kg of body mass, taken 45-60 minutes before exercise,
+can improve endurance and technical accuracy. However, doses exceeding 9 mg/kg do not
+provide additional benefits and may cause adverse side effects like jitters or sleep disruption.
+Dietary Nitrates: Oxygen Efficiency
+Beetroot juice is frequently used for its high nitrate content. Nitrates are converted to nitric oxide
+in the body, which improves blood flow and reduces the oxygen cost of exercise. Protocol
+studies show that beetroot supplementation can improve power output in Wingate tests and
+
+--- Page 7 ---
+reduce 4-km running times. The recommended dose is ~400-600 mg of nitrate, taken 2-3 hours
+before planned exercise.
+Anthocyanins and Sleep: Tart Cherry Juice
+Tart cherry juice (Montmorency) is utilized for its anti-inflammatory properties and its role as a
+natural source of melatonin. Consuming cherry juice for several days surrounding intense
+exercise can reduce muscle soreness and markers of inflammation. While some studies show
+limited effects on semi-professional soccer players, the broader consensus in the system is its
+utility as a recovery and sleep aid.
+Supplement / Food Primary Functional Key Benefit Target Dosage
+Compound
+Beetroot Juice Nitrates Improved O_2 400–600 mg pre-ex
+efficiency
+Tart Cherry Juice Anthocyanins / Inflammation / Sleep 30ml concentrate (x2)
+Melatonin
+Caffeine Trimethylxanthine Reduced RPE / 3–6 mg/kg pre-ex
+Vigilance
+Creatine Phosphocreatine ATP resynthesis / 3–5g daily
+Power
+B-Alanine Carnosine precursor Intracellular buffering 3.2–6.4g daily
+Nutrition for Aging and Long-Term Vitality
+An often-overlooked aspect of the James Collins system is its application to the aging
+population. Collins argues that the principles of elite sport—managing energy, maintaining
+muscle, and supporting recovery—are even more critical as we age. The "Energy Plan"
+provides a blueprint for holding back the physiological decline associated with aging.
+Addressing Sarcopenia and Anabolic Resistance
+The natural loss of muscle mass (sarcopenia) begins in the 30s and accelerates thereafter.
+Aging muscles become "anabolically resistant," requiring a higher dose of protein to stimulate
+the same growth and repair signals as younger muscles. Collins recommends that the aging
+population increase their protein intake to a minimum of 1.2 g \cdot kg^{-1}, focusing on
+"complete" proteins like dairy, poultry, fish, and quinoa.
+Metabolic Flexibility and Sugar Management
+As metabolic flexibility declines with age, the body becomes less efficient at clearing glucose
+from the blood. The system advises aging individuals to strictly marry their carbohydrate intake
+to their activity levels. On sedentary days, carbohydrates at dinner should be removed and
+replaced with a larger portion of protein and vegetables. Furthermore, the system emphasizes
+the cardiovascular and anti-inflammatory benefits of omega-3 fatty acids from oily fish (salmon,
+mackerel, sardines) to lower the risk of heart disease and arthritis.
+The Culinary Interface: Recipe Engineering for
+
+--- Page 8 ---
+Performance
+A significant differentiator of the James Collins system is its collaboration with professional chefs
+to create nutritionally balanced, performance-driven recipes. These recipes are designed to
+meet specific functional goals: "Fuelling" (high carb), "Recovery" (high protein), and "Body Fat"
+(low carb).
+Sample Fuelling Recipes (High Intensity Prep)
+The following recipes are engineered to maximize glycogen stores and sustain energy during
+intense activity:
+● Mexican Chicken Stew with Quinoa & Beans: This freezable dish combines lean
+chicken breast (33.4g protein) with quinoa and pinto beans for complex carbohydrates.
+Preparation involves frying onions and peppers in olive oil, adding chipotle paste and
+chopped tomatoes, and simmering the chicken for 20 minutes.
+● Moroccan Chicken with Sweet Potato Mash: A low-fat meal providing 39g of protein
+and 59g of carbohydrates. The chicken is seasoned with ras-el-hanout, browned, and
+simmered in a sauce of chicken stock, honey, and lemon juice, served over a mash of
+sweet potatoes.
+● Thai Prawn & Ginger Noodles: A low-calorie dinner (426 kcal) utilizing 100g of rice
+noodles and 175g of raw king prawns. It features a sauce of orange juice, red curry paste,
+and fish sauce, with aromatic ginger and garlic.
+Sample Maintenance Recipes (Recovery and Body Composition)
+For rest days or evening meals after morning training:
+● Crab & Asparagus Omelette: A high-protein, low-carbohydrate breakfast or dinner
+option that focuses on nutrient-dense vegetables and lean protein.
+● Salmon Pasta with Peas: A high-fiber, high-protein meal (463 kcal) that packs 25g of
+protein and 44g of carbohydrates. It utilizes whole-wheat fusilli, frozen peas, and skinless
+salmon fillets, finished with low-fat crème fraîche and chives.
+● Spicy Chicken & Avocado Wraps: A 403-kcal lunch providing 29g of protein and 32g of
+carbohydrates. Thinly sliced chicken is marinated in lime and chili, fried, and served in
+seeded wraps with smashed avocado and roasted red peppers.
+Breakfast and Snack Dynamics
+The system identifies breakfast as the meal people most often struggle with in terms of protein
+intake. Collins suggests adding low-fat Greek yogurt to the morning routine or utilizing specific
+"Fuelling" snacks:
+● Mexican Beans & Avocado on Toast: A 368-kcal vegan option featuring black beans
+(12g protein, 30g carbs) seasoned with cumin and chipotle, served on seeded toast with a
+fresh tomato salsa and sliced avocado.
+● Apple & Linseed Porridge: A digetion-friendly breakfast (236 kcal) made with 100g of
+oats, grated apples, and skimmed milk, topped with ground linseed and probiotic yogurt.
+● Cajun Blackened Chicken with Supergreen Quinoa: A robust lunch providing 33g of
+protein. The "supergreen" element is a purée of spinach, mint, and coriander mixed into
+
+--- Page 9 ---
+cooked quinoa with pomegranate seeds and edamame beans.
+Dish Name Goal Protein (g) Carbs (g) Fat (g) Kcal
+Mexican Fuelling 33.4 34.7 6.0 336
+Chicken Stew
+Moroccan Fuelling 39.0 59.0 9.0 460
+Chicken
+Thai Prawn Fuelling 24.0 59.0 9.0 426
+Noodles
+Salmon Pasta Recovery 25.0 44.0 19.0 463
+Chicken & Recovery 29.0 32.0 16.0 403
+Avocado Wrap
+Mexican Beans Fuelling 12.0 30.0 19.0 368
+on Toast
+Clinical translation: The "Human Performance Gap"
+James Collins has extended the principles of elite sport to high performers in business and
+entertainment through his Harley Street clinic. He identifies a "Human Performance Gap" where
+corporate executives and entertainment talent often exhibit less structure in their health and
+performance than athletes, leading to burnout and erratic energy levels.
+The Business of Energy Management
+The Collins methodology for CEOs and corporate leaders focuses on "energy management"
+rather than time management. By treating the working day like a training cycle, executives can
+use nutritional periodization to power through the "4pm slump" and maintain cognitive focus
+during high-stakes decisions. This involves the strategic use of "maintenance
+snacks"—protein-based options like Greek yogurt pots or spiced nuts—to offset mid-afternoon
+hunger and prevent blood sugar spikes.
+Performance Nutrition for Performers
+Collins has also applied his expertise to the music and film industries, working with artists like
+Stormzy and headline musicians to fuel their grueling tour schedules and studio sessions. For a
+musician, a three-hour stage performance is physiologically equivalent to an elite sporting
+event, requiring specific pre-performance loading and post-performance recovery protocols to
+ensure they can maintain their schedule without immune suppression or physical breakdown.
+Environmental Psychology and Behavioral
+Architecture
+A sophisticated component of the Collins system is its recognition of environmental and
+psychological triggers. Behavioral change is not simply a matter of willpower but of "managing
+your environment".
+The Influence of Music and Ambience
+
+--- Page 10 ---
+Research integrated into the "Energy Plan" explores the unexpected influence of music on
+eating habits. Fast-paced, high-tempo music can unconsciously increase the speed of eating
+and the total amount of food consumed. For athletes aiming for weight loss or mindful eating,
+slower-paced music or the removal of televisions and distractions is recommended to allow for
+better signaling of satiety.
+Habit Architecture and Resistance
+The 2012 Olympic village serves as a case study for habit architecture. Despite being
+surrounded by healthy options, athletes were also presented with a McDonald's restaurant,
+demonstrating that even the world's most disciplined performers are susceptible to
+environmental temptation. Collins advocates for organizing the home and kitchen to "set
+yourself up for success"—placing pre-chopped vegetables and healthy snacks at eye level and
+ensuring that processed foods require significant effort to access.
+Future Directions: Human Performance 2.0 and
+Beyond
+As we approach 2026, James Collins outlines several emerging trends that will redefine the field
+of human performance. These include the disruptive influence of AI, the importance of
+"neuro-rights," and the rise of talent-led brands.
+### Generative AI and Hyper-Personalization
+The integration of Generative AI, such as GPT-4, into nutrition apps will allow for unprecedented
+levels of personalization. These systems will eventually be able to cross-reference an athlete’s
+real-time metabolic data with their training schedule to provide instant, meal-by-meal
+adjustments to their "Performance Plate". However, this brings to the fore the issue of personal
+data protection and "neuro-rights"—the ethics of protecting an individual’s brain data from
+exploitation.
+Acoustic AI and Employee Wellbeing
+Innovative technologies such as "Acoustic AI"—listening to the environment to improve
+performance—are on the horizon. This could involve monitoring the acoustic environment of a
+workplace or dining hall to optimize the sensory experience for focus or recovery. Furthermore,
+the system predicts that employee wellbeing will shift from being viewed as a "perk" (e.g., free
+office snacks) to a fundamental business strategy aligned with the UN Sustainable Development
+Goals.
+Talent-Led Brands and CPG Innovation
+The success of talent-led brands like PRIME Hydration demonstrates a bold new model in
+consumer packaged goods (CPG). Collins suggests that this trend will continue, but
+performance nutritionists will play a critical role in ensuring that these products are backed by
+the same scientific rigor found in elite sport protocols.
+
+--- Page 11 ---
+Conclusion: A Unified Theory of Strategic Fueling
+The James Collins Sports Nutrition System represents the crystallization of twenty years of
+research and elite-level practice. It is a system built on the philosophy that there are no
+"unhealthy foods," only unhealthy diets and poorly timed substrate intake. By centering the
+methodology on "fuel for the work required," Collins provides a framework that is both
+scientifically rigorous for the elite athlete and accessible for the general population.
+The visual simplicity of the Performance Plate, the precision of Match Day protocols, and the
+holistic focus on sleep, hydration, and environmental psychology create a robust ecosystem for
+performance. As the field of human performance continues to evolve toward a more
+data-integrated, "2.0" version, the core principles of strategic carbohydrate periodization and
+protein-led recovery will remain the foundational pillars of success. This approach ensures that
+whether the goal is an Olympic gold medal, a multi-million-pound business merger, or simply
+healthy aging, the individual is equipped with the physiological architecture to thrive.
+Works cited
+1. Nutrition for football - James Collins | Human Performance & Nutrition,
+https://jamescollinsnutrition.com/nutrition-for-football/ 2. James Collins on nutrition in football -
+FIFA Training Centre,
+https://www.fifatrainingcentre.com/en/environment/expert-knowledge/nutrition-in-football.php 3.
+Defining Best-Practice Nutrition Recommendations in Professional Football: The UEFA Expert
+Group Statement - Issuu, https://issuu.com/lmeda/docs/fmpa_34_single_pages/s/11972385 4.
+James Collins – Optimal Nutrition Service Provision - Inform Performance,
+https://www.informperformance.com/blog/james-collins-optimal-nutrition-service-provision-mana
+ging-director-of-intra-performance-group 5. The Energy Plan | Summary, Quotes, Audio -
+SoBrief, https://sobrief.com/books/the-energy-plan 6. The Energy Plan Summary of Key Ideas
+and Review | James Collins - Blinkist, https://www.blinkist.com/en/books/the-energy-plan-en 7.
+Elite Sports Nutritionist James Collins Says It's Time To Stop Fasting And Start Fuelling For
+Strength, Stamina And Energy - RSNG,
+https://uk.rsng.com/categories/money/articles/elite-sports-nutritionist-james-collins-says-it-s-time
+-to-stop-fasting-and-start-fuelling-for-strength-stamina-and-energy 8. How to fuel your body like
+an athlete - BBC Good Food, https://www.bbcgoodfood.com/health/fitness/what-energy-plan 9.
+FAQ's: What should I eat before my workout? - James Collins,
+https://jamescollinsnutrition.com/monthly-column/faqs-what-should-i-eat-before-my-workout/ 10.
+Football nutrition: time for a new consensus? | Request PDF - ResearchGate,
+https://www.researchgate.net/publication/314190486_Football_nutrition_time_for_a_new_conse
+nsus 11. UCI Sports Nutrition Project: Nutritional Periodization: Strategies to Enhance Training
+Adaptation and Recovery in - Human Kinetics Journals,
+https://journals.humankinetics.com/abstract/journals/ijsnem/aop/article-10.1123-ijsnem.2025-00
+73/article-10.1123-ijsnem.2025-0073.xml 12. Fuelling for the Work Required in Professional
+Football: A ... - Issuu, https://issuu.com/lmeda/docs/fmpa_38_single_pages/s/16030854 13.
+Physical loading in professional soccer players: Implications for contemporary guidelines to
+encompass carbohydrate periodization - Taylor & Francis Online,
+https://www.tandfonline.com/doi/full/10.1080/02640414.2022.2044135 14. Physical loading in
+professional soccer players - Pure,
+https://pure-oai.bham.ac.uk/ws/files/222961228/Physical_loading_in_professional_soccer_playe
+
+--- Page 12 ---
+rs_Implications_for_contemporary_guidelines_to_encompass_carbohydrate_periodization.pdf
+15. What to eat before a run - BBC Good Food,
+https://www.bbcgoodfood.com/health/fitness/what-eat-your-run 16. The Energy Plan - Book
+Summary : r/20minutebooks - Reddit,
+https://www.reddit.com/r/20minutebooks/comments/1hl0yf3/the_energy_plan_book_summary/
+17. Build some into your life - James Collins,
+https://jamescollinsnutrition.com/wp-content/uploads/2020/09/Saga-Magazine-02.02.19-2.pdf
+18. Athletes' nutritional demands: a narrative review of nutritional requirements - PMC,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10848936/ 19. What should elite football players eat
+on training days? - Barça Innovation Hub,
+https://barcainnovationhub.fcbarcelona.com/blog/what-should-elite-football-players-eat-on-traini
+ng-days/ 20. NUTRITION FOR TOURNAMENT FOOTBALL - Aspetar Sports Medicine Journal -
+Home,
+https://journal.aspetar.com/en/archive/volume-11-targeted-topic-sports-science-in-football/nutriti
+on-for-tournament-football 21. James Collins 5 essential foods for football - YouTube,
+https://www.youtube.com/watch?v=S9OPIpgD4c8 22. What should I eat if I exercise in the
+morning? | Good Food,
+https://www.bbcgoodfood.com/health/fitness/what-should-i-eat-if-i-exercise-morning 23. The
+Energy Plan Summary, PDF, EPUB, Audio - BeFreed,
+https://www.befreed.ai/book/the-energy-plan-by-james-collins 24. Nutrition strategies for
+optimum football performance on matchday - HFE,
+https://www.hfe.co.uk/nutrition/articles/nutrition-for-football-performance-on-matchday/ 25.
+Nutritional recommendations for before, during and after a football match,
+https://barcainnovationhub.fcbarcelona.com/blog/nutritional-recommendations-for-before-during-
+and-after-a-football-match/ 26. How to Eat and Fuel Before a Football Match to Perform Your
+Best - Neil Livemore,
+https://www.neillivemore.com/post/how-to-eat-and-fuel-before-a-match-or-event 27. How to stay
+hydrated on a run - BBC Good Food,
+https://www.bbcgoodfood.com/health/fitness/how-stay-hydrated 28. Acute effects of beetroot
+juice and caffeine co-ingestion during a team-sport-specific intermittent exercise test in
+semi-professional soccer players: a randomized, double-blind, placebo-controlled study - PMC,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8966187/ 29. Juice-Based Supplementation Strategies
+for Athletic Performance and Recovery: A Systematic Review - PMC,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12389966/ 30. Beetroot Juice Supplementation as a
+Healthy Aging Strategy Through Improving Physical Performance and Cognitive Functions: A
+Systematic Review - MDPI, https://www.mdpi.com/2072-6643/17/24/3954 31. Tart Cherry Juice:
+No Effect on Muscle Function Loss or Muscle Soreness in Professional Soccer Players After a
+Match | Request PDF - ResearchGate,
+https://www.researchgate.net/publication/333743074_Tart_Cherry_Juice_No_Effect_on_Muscle
+_Function_Loss_or_Muscle_Soreness_in_Professional_Soccer_Players_After_a_Match 32.
+Recipes | James Collins | Human Performance & Nutrition,
+https://jamescollinsnutrition.com/recipes/ 33. What should I eat if I exercise in the evening? -
+BBC Good Food,
+https://www.bbcgoodfood.com/health/fitness/what-should-i-eat-if-i-exercise-evening 34.
+Marathon meal plan - Saturday | Good Food,
+https://www.bbcgoodfood.com/health/fitness/marathon-meal-plan-saturday 35. James Collins |
+Human Performance & Nutrition | Applying the latest principles from elite sport – shaping how to
+use targeted nutrition to achieve your goals, https://jamescollinsnutrition.com/ 36. Performance
+
+--- Page 13 ---
+Nutrition: James Collins - Apple Podcasts,
+https://podcasts.apple.com/in/podcast/performance-nutrition-james-collins/id1564063336?i=100
+0651711929 37. Articles | James Collins | Human Performance & Nutrition,
+https://jamescollinsnutrition.com/articles/ 38. The foundation for a new direction: Human
+Performance 2.0 | James Collins,
+https://jamescollinsnutrition.com/articles/the-foundation-for-a-new-direction-human-performance
+-2-0/ 39. The Energy Plan - Audiobook Summary - 20 Minute Books,
+https://www.20minutebooks.com/the-energy-plan 40. Snacks | Meal types | James Collins |
+Human Performance & Nutrition, https://jamescollinsnutrition.com/recipes/category/snacks/ 41.
+News | James Collins | Human Performance & Nutrition, https://jamescollinsnutrition.com/news/
+42. How to fuel with intent - The Edge - brought to you by The Athlete's Voice - 4CAST,
+https://www.4castmg.co.uk/the-edge/how-to-fuel-with-intent
